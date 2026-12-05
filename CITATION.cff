@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software or the BanglaMGT-Bench data, please cite the paper below."
+title: "BanglaMGT: benchmark and code for machine-generated text detection in Bangla"
+type: software
+license: MIT
+repository-code: "https://github.com/MIHMahmudEli/banglamgt"
+authors:
+  - given-names: Tasnim Bari
+    family-names: Jenny
+    orcid: "https://orcid.org/0009-0003-5206-1657"
+  - given-names: Mohsin Ibna
+    family-names: Hossain
+    orcid: "https://orcid.org/0009-0003-9123-9040"
+  - given-names: Md. Owafeeuzzaman
+    family-names: Patwary
+    orcid: "https://orcid.org/0009-0005-8338-2415"
+  - given-names: Tze Hui
+    family-names: Liew
+    orcid: "https://orcid.org/0000-0001-5069-8441"
+  - given-names: Md. Reazul
+    family-names: Islam
+    orcid: "https://orcid.org/0009-0003-7481-5982"
+preferred-citation:
+  type: article
+  title: "Script Matters: Robust Detection of Machine-Generated Text in Bangla Online Content Across Native, Romanized and Code-Mixed Scripts"
+  year: 2026
+  notes: "Manuscript under review"
+  authors:
+    - given-names: Tasnim Bari
+      family-names: Jenny
+    - given-names: Mohsin Ibna
+      family-names: Hossain
+    - given-names: Md. Owafeeuzzaman
+      family-names: Patwary
+    - given-names: Tze Hui
+      family-names: Liew
+    - given-names: Md. Reazul
+      family-names: Islam

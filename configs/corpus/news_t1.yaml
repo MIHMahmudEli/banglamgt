@@ -1,0 +1,8 @@
+# T1 tier: 200 news docs from XL-Sum bengali (BBC Bangla). CC BY-NC-SA 4.0.
+source: news
+domain: news
+track: bn
+target_count: 1000
+scan_limit: 5000
+seed: 20260707
+output: data/human/news_t1.jsonl
