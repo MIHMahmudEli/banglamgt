@@ -1,0 +1,111 @@
+{
+ "gpu": "Tesla T4",
+ "cpu": "Model name:                              Intel(R) Xeon(R) CPU @ 2.00GHz",
+ "n_cpu": 4,
+ "n_texts": 100,
+ "median_words": 230.0,
+ "torch": "2.11.0+cu130",
+ "python": "3.13.16",
+ "qwen7b": {
+  "model": "Qwen/Qwen2.5-7B",
+  "quantization": "4-bit NF4",
+  "weights_gb": 5.85,
+  "baseline_before_load_gb": 0.0,
+  "peak_allocated_gb": 6.8,
+  "zero_shot_scores": {
+   "mean_ms": 2781.2,
+   "median_ms": 4036.67,
+   "p90_ms": 4295.31
+  },
+  "scores_plus_fertility": {
+   "mean_ms": 2840.77,
+   "median_ms": 4287.85,
+   "p90_ms": 4351.84
+  },
+  "allocated_after_cleanup_gb": 0.01
+ },
+ "bloom7b": {
+  "model": "bigscience/bloom-7b1",
+  "quantization": "4-bit NF4",
+  "weights_gb": 5.48,
+  "baseline_before_load_gb": 0.01,
+  "peak_allocated_gb": 7.01,
+  "zero_shot_scores": {
+   "mean_ms": 2036.12,
+   "median_ms": 1876.99,
+   "p90_ms": 4317.34
+  },
+  "scores_plus_fertility": {
+   "mean_ms": 2041.93,
+   "median_ms": 1874.22,
+   "p90_ms": 4319.38
+  },
+  "allocated_after_cleanup_gb": 0.01
+ },
+ "gpt2large": {
+  "model": "openai-community/gpt2-large",
+  "quantization": "4-bit NF4",
+  "weights_gb": 0.67,
+  "baseline_before_load_gb": 0.01,
+  "peak_allocated_gb": 1.26,
+  "zero_shot_scores": {
+   "mean_ms": 738.98,
+   "median_ms": 1047.88,
+   "p90_ms": 1086.17
+  },
+  "scores_plus_fertility": {
+   "mean_ms": 729.84,
+   "median_ms": 1053.6,
+   "p90_ms": 1074.03
+  },
+  "allocated_after_cleanup_gb": 0.01
+ },
+ "banglabert": {
+  "model": "csebuetnlp/banglabert",
+  "precision": "float32",
+  "batch_size": 1,
+  "max_length": 512,
+  "weights_gb": 0.442,
+  "baseline_before_load_gb": 0.01,
+  "peak_allocated_gb": 0.461,
+  "mean_ms": 23.39,
+  "median_ms": 24.59,
+  "p90_ms": 34.96
+ },
+ "xlmr": {
+  "model": "xlm-roberta-base",
+  "precision": "float32",
+  "batch_size": 1,
+  "max_length": 512,
+  "weights_gb": 1.113,
+  "baseline_before_load_gb": 0.01,
+  "peak_allocated_gb": 1.132,
+  "mean_ms": 24.27,
+  "median_ms": 32.32,
+  "p90_ms": 36.89
+ },
+ "sard_lite_cpu": {
+  "n_features": 13,
+  "model_file_mb": 1.03,
+  "model_rss_mb": 6.25,
+  "per_doc_python_peak_mb": 0.559,
+  "mean_ms": 8.45,
+  "median_ms": 8.21,
+  "p90_ms": 17.78
+ },
+ "sard_full_incremental_cpu": {
+  "n_features": 31,
+  "model_file_mb": 1.047,
+  "model_rss_mb": 0.79,
+  "per_doc_python_peak_mb": 0.57,
+  "mean_ms": 9.04,
+  "median_ms": 8.66,
+  "p90_ms": 18.32
+ },
+ "sard_full_end_to_end": {
+  "definition": "three scoring passes with fertility (GPU) + incremental (CPU), per document, models resident",
+  "mean_ms": 5621.58,
+  "median_ms": 7278.21,
+  "p90_ms": 9731.49
+ }
+}

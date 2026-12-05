@@ -1,0 +1,11 @@
+{
+ "n_texts": 2170,
+ "n_skipped_unaligned": 2,
+ "n_word_tokens": 585350,
+ "token_share": 0.3545,
+ "token_share_nonoise": 0.3714,
+ "type_share": 0.2951,
+ "n_types": 71673,
+ "form_share": 0.31,
+ "n_forms_indep": 69058
+}

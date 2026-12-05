@@ -1,0 +1,11 @@
+# T0 tier: social_short stress subset from SentNoB long tail.
+source: sentnob
+domain: social_short
+track: bn
+target_count: 200
+scan_limit: 16000       # full SentNoB train is ~15.7K
+min_words: 30
+max_words: 150
+min_sentences: 1        # short comments are often single-sentence
+seed: 20260707
+output: data/human/social_short_t0.jsonl

@@ -1,0 +1,598 @@
+detector,protocol,metric,reported,dedup,n_neg_dedup,n_pos_dedup,diff
+banglabert_aug,clean_native,auroc,1.0,1.0,599.0,339.0,0.0
+banglabert_aug,clean_native,tpr_at_tau,0.9874,0.9872,599.0,339.0,-0.000200000000000089
+banglabert_aug,clean_native,fpr_at_tau,0.0011,0.0011,599.0,339.0,0.0
+banglabert_aug,paraphrase,auroc,0.9999,0.9999,599.0,269.0,0.0
+banglabert_aug,paraphrase,tpr_at_tau,0.989,0.9888,599.0,269.0,-0.00019999999999997797
+banglabert_aug,paraphrase,fpr_at_tau,0.0011,0.0011,599.0,269.0,0.0
+banglabert_aug,backtrans,auroc,1.0,1.0,599.0,339.0,0.0
+banglabert_aug,backtrans,tpr_at_tau,0.9864,0.9862,599.0,339.0,-0.000200000000000089
+banglabert_aug,backtrans,fpr_at_tau,0.0011,0.0011,599.0,339.0,0.0
+banglabert_aug,codemix,auroc,0.9938,0.9937,599.0,316.0,-9.999999999998899e-05
+banglabert_aug,codemix,tpr_at_tau,0.8323,0.8312,599.0,316.0,-0.0010999999999999899
+banglabert_aug,codemix,fpr_at_tau,0.0011,0.0011,599.0,316.0,0.0
+banglabert_aug,legacy_native,auroc,0.9984,0.9984,599.0,335.0,0.0
+banglabert_aug,legacy_native,tpr_at_tau,0.9027,0.9015,599.0,335.0,-0.0011999999999999789
+banglabert_aug,legacy_native,fpr_at_tau,0.0011,0.0011,599.0,335.0,0.0
+banglabert_aug,romanized_rule,auroc,0.987,0.9869,628.0,335.0,-9.999999999998899e-05
+banglabert_aug,romanized_rule,tpr_at_tau,0.9027,0.9015,628.0,335.0,-0.0011999999999999789
+banglabert_aug,romanized_rule,fpr_at_tau,0.0318,0.0318,628.0,335.0,0.0
+banglabert_aug,romanized_org,auroc,0.9989,0.9989,150.0,335.0,0.0
+banglabert_aug,romanized_org,tpr_at_tau,0.9027,0.9015,150.0,335.0,-0.0011999999999999789
+banglabert_aug,romanized_org,fpr_at_tau,0.0022,0.0022,150.0,335.0,0.0
+banglabert_aug,romanized_all,auroc,0.9893,0.9892,778.0,335.0,-9.999999999998899e-05
+banglabert_aug,romanized_all,tpr_at_tau,0.9027,0.9015,778.0,335.0,-0.0011999999999999789
+banglabert_aug,romanized_all,fpr_at_tau,0.0261,0.0261,778.0,335.0,0.0
+banglabert_aug,banglish_native,auroc,0.9996,0.9991,150.0,38.0,-0.000500000000000056
+banglabert_aug,banglish_native,tpr_at_tau,0.9693,0.9298,150.0,38.0,-0.03950000000000009
+banglabert_aug,banglish_native,fpr_at_tau,0.0022,0.0022,150.0,38.0,0.0
+banglabert_aug,mixed_pool,auroc,0.9964,0.9961,1377.0,712.0,-0.00029999999999996696
+banglabert_aug,mixed_pool,tpr_at_tau,0.948,0.9438,1377.0,712.0,-0.0041999999999999815
+banglabert_aug,mixed_pool,fpr_at_tau,0.0152,0.0153,1377.0,712.0,9.99999999999994e-05
+banglabert_aug,human FPR [native],auroc,,,599.0,0.0,
+banglabert_aug,human FPR [native],tpr_at_tau,,,599.0,0.0,
+banglabert_aug,human FPR [native],fpr_at_tau,0.0011,0.0011,599.0,0.0,0.0
+banglabert_aug,human FPR [romanized_rule],auroc,,,628.0,0.0,
+banglabert_aug,human FPR [romanized_rule],tpr_at_tau,,,628.0,0.0,
+banglabert_aug,human FPR [romanized_rule],fpr_at_tau,0.0318,0.0318,628.0,0.0,0.0
+banglabert_aug,human FPR [organic_banglish],auroc,,,150.0,0.0,
+banglabert_aug,human FPR [organic_banglish],tpr_at_tau,,,150.0,0.0,
+banglabert_aug,human FPR [organic_banglish],fpr_at_tau,0.0022,0.0022,150.0,0.0,0.0
+banglabert_augind,clean_native,auroc,0.9999,0.9999,599.0,339.0,0.0
+banglabert_augind,clean_native,tpr_at_tau,0.9815,0.9813,599.0,339.0,-0.000200000000000089
+banglabert_augind,clean_native,fpr_at_tau,0.0022,0.0022,599.0,339.0,0.0
+banglabert_augind,paraphrase,auroc,0.9999,0.9999,599.0,269.0,0.0
+banglabert_augind,paraphrase,tpr_at_tau,0.9902,0.9901,599.0,269.0,-9.999999999998899e-05
+banglabert_augind,paraphrase,fpr_at_tau,0.0022,0.0022,599.0,269.0,0.0
+banglabert_augind,backtrans,auroc,1.0,1.0,599.0,339.0,0.0
+banglabert_augind,backtrans,tpr_at_tau,0.9893,0.9892,599.0,339.0,-9.999999999998899e-05
+banglabert_augind,backtrans,fpr_at_tau,0.0022,0.0022,599.0,339.0,0.0
+banglabert_augind,codemix,auroc,0.9917,0.9916,599.0,316.0,-9.999999999998899e-05
+banglabert_augind,codemix,tpr_at_tau,0.7896,0.788,599.0,316.0,-0.0015999999999999348
+banglabert_augind,codemix,fpr_at_tau,0.0022,0.0022,599.0,316.0,0.0
+banglabert_augind,legacy_native,auroc,0.9976,0.9976,599.0,335.0,0.0
+banglabert_augind,legacy_native,tpr_at_tau,0.8466,0.8458,599.0,335.0,-0.0008000000000000229
+banglabert_augind,legacy_native,fpr_at_tau,0.0022,0.0022,599.0,335.0,0.0
+banglabert_augind,romanized_rule,auroc,0.9789,0.9787,628.0,335.0,-0.00019999999999997797
+banglabert_augind,romanized_rule,tpr_at_tau,0.8466,0.8458,628.0,335.0,-0.0008000000000000229
+banglabert_augind,romanized_rule,fpr_at_tau,0.0281,0.0281,628.0,335.0,0.0
+banglabert_augind,romanized_org,auroc,0.9989,0.9989,150.0,335.0,0.0
+banglabert_augind,romanized_org,tpr_at_tau,0.8466,0.8458,150.0,335.0,-0.0008000000000000229
+banglabert_augind,romanized_org,fpr_at_tau,0.0,0.0,150.0,335.0,0.0
+banglabert_augind,romanized_all,auroc,0.9827,0.9826,778.0,335.0,-9.999999999998899e-05
+banglabert_augind,romanized_all,tpr_at_tau,0.8466,0.8458,778.0,335.0,-0.0008000000000000229
+banglabert_augind,romanized_all,fpr_at_tau,0.0227,0.0227,778.0,335.0,0.0
+banglabert_augind,banglish_native,auroc,0.9999,0.9998,150.0,38.0,-9.999999999998899e-05
+banglabert_augind,banglish_native,tpr_at_tau,0.9693,0.9298,150.0,38.0,-0.03950000000000009
+banglabert_augind,banglish_native,fpr_at_tau,0.0,0.0,150.0,38.0,0.0
+banglabert_augind,mixed_pool,auroc,0.9946,0.9942,1377.0,712.0,-0.00040000000000006697
+banglabert_augind,mixed_pool,tpr_at_tau,0.9207,0.9148,1377.0,712.0,-0.005900000000000016
+banglabert_augind,mixed_pool,fpr_at_tau,0.0138,0.0138,1377.0,712.0,0.0
+banglabert_augind,human FPR [native],auroc,,,599.0,0.0,
+banglabert_augind,human FPR [native],tpr_at_tau,,,599.0,0.0,
+banglabert_augind,human FPR [native],fpr_at_tau,0.0022,0.0022,599.0,0.0,0.0
+banglabert_augind,human FPR [romanized_rule],auroc,,,628.0,0.0,
+banglabert_augind,human FPR [romanized_rule],tpr_at_tau,,,628.0,0.0,
+banglabert_augind,human FPR [romanized_rule],fpr_at_tau,0.0281,0.0281,628.0,0.0,0.0
+banglabert_augind,human FPR [organic_banglish],auroc,,,150.0,0.0,
+banglabert_augind,human FPR [organic_banglish],tpr_at_tau,,,150.0,0.0,
+banglabert_augind,human FPR [organic_banglish],fpr_at_tau,0.0,0.0,150.0,0.0,0.0
+banglabert,clean_native,auroc,0.9997,0.9997,599.0,339.0,0.0
+banglabert,clean_native,tpr_at_tau,0.9883,0.9882,599.0,339.0,-9.999999999998899e-05
+banglabert,clean_native,fpr_at_tau,0.005,0.005,599.0,339.0,0.0
+banglabert,paraphrase,auroc,0.9998,0.9998,599.0,269.0,0.0
+banglabert,paraphrase,tpr_at_tau,0.9939,0.9938,599.0,269.0,-9.999999999998899e-05
+banglabert,paraphrase,fpr_at_tau,0.005,0.005,599.0,269.0,0.0
+banglabert,backtrans,auroc,0.9994,0.9994,599.0,339.0,0.0
+banglabert,backtrans,tpr_at_tau,0.9757,0.9754,599.0,339.0,-0.00029999999999996696
+banglabert,backtrans,fpr_at_tau,0.005,0.005,599.0,339.0,0.0
+banglabert,codemix,auroc,0.9785,0.9782,599.0,316.0,-0.000300000000000078
+banglabert,codemix,tpr_at_tau,0.7354,0.7342,599.0,316.0,-0.0012000000000000899
+banglabert,codemix,fpr_at_tau,0.005,0.005,599.0,316.0,0.0
+banglabert,legacy_native,auroc,0.7794,0.7796,599.0,335.0,0.00019999999999997797
+banglabert,legacy_native,tpr_at_tau,0.0442,0.0448,599.0,335.0,0.0005999999999999964
+banglabert,legacy_native,fpr_at_tau,0.005,0.005,599.0,335.0,0.0
+banglabert,romanized_rule,auroc,0.6791,0.6784,628.0,335.0,-0.0007000000000000339
+banglabert,romanized_rule,tpr_at_tau,0.0442,0.0448,628.0,335.0,0.0005999999999999964
+banglabert,romanized_rule,fpr_at_tau,0.0,0.0,628.0,335.0,0.0
+banglabert,romanized_org,auroc,0.6859,0.6851,150.0,335.0,-0.0007999999999999119
+banglabert,romanized_org,tpr_at_tau,0.0442,0.0448,150.0,335.0,0.0005999999999999964
+banglabert,romanized_org,fpr_at_tau,0.0022,0.0022,150.0,335.0,0.0
+banglabert,romanized_all,auroc,0.6804,0.6797,778.0,335.0,-0.0007000000000000339
+banglabert,romanized_all,tpr_at_tau,0.0442,0.0448,778.0,335.0,0.0005999999999999964
+banglabert,romanized_all,fpr_at_tau,0.0004,0.0004,778.0,335.0,0.0
+banglabert,banglish_native,auroc,0.9998,0.9996,150.0,38.0,-0.00019999999999997797
+banglabert,banglish_native,tpr_at_tau,0.9923,0.9825,150.0,38.0,-0.00979999999999992
+banglabert,banglish_native,fpr_at_tau,0.0022,0.0022,150.0,38.0,0.0
+banglabert,mixed_pool,auroc,0.878,0.8697,1377.0,712.0,-0.008299999999999974
+banglabert,mixed_pool,tpr_at_tau,0.5726,0.544,1377.0,712.0,-0.02859999999999996
+banglabert,mixed_pool,fpr_at_tau,0.0024,0.0024,1377.0,712.0,0.0
+banglabert,human FPR [native],auroc,,,599.0,0.0,
+banglabert,human FPR [native],tpr_at_tau,,,599.0,0.0,
+banglabert,human FPR [native],fpr_at_tau,0.005,0.005,599.0,0.0,0.0
+banglabert,human FPR [romanized_rule],auroc,,,628.0,0.0,
+banglabert,human FPR [romanized_rule],tpr_at_tau,,,628.0,0.0,
+banglabert,human FPR [romanized_rule],fpr_at_tau,0.0,0.0,628.0,0.0,0.0
+banglabert,human FPR [organic_banglish],auroc,,,150.0,0.0,
+banglabert,human FPR [organic_banglish],tpr_at_tau,,,150.0,0.0,
+banglabert,human FPR [organic_banglish],fpr_at_tau,0.0022,0.0022,150.0,0.0,0.0
+xlmr_aug,clean_native,auroc,0.9993,0.9993,599.0,339.0,0.0
+xlmr_aug,clean_native,tpr_at_tau,0.9874,0.9872,599.0,339.0,-0.000200000000000089
+xlmr_aug,clean_native,fpr_at_tau,0.0133,0.0134,599.0,339.0,0.00010000000000000113
+xlmr_aug,paraphrase,auroc,0.9997,0.9997,599.0,269.0,0.0
+xlmr_aug,paraphrase,tpr_at_tau,0.9939,0.9938,599.0,269.0,-9.999999999998899e-05
+xlmr_aug,paraphrase,fpr_at_tau,0.0133,0.0134,599.0,269.0,0.00010000000000000113
+xlmr_aug,backtrans,auroc,0.9986,0.9986,599.0,339.0,0.0
+xlmr_aug,backtrans,tpr_at_tau,0.9747,0.9744,599.0,339.0,-0.00029999999999996696
+xlmr_aug,backtrans,fpr_at_tau,0.0133,0.0134,599.0,339.0,0.00010000000000000113
+xlmr_aug,codemix,auroc,0.9983,0.9982,599.0,316.0,-9.999999999998899e-05
+xlmr_aug,codemix,tpr_at_tau,0.9708,0.9705,599.0,316.0,-0.00029999999999996696
+xlmr_aug,codemix,fpr_at_tau,0.0133,0.0134,599.0,316.0,0.00010000000000000113
+xlmr_aug,legacy_native,auroc,0.9978,0.9978,599.0,335.0,0.0
+xlmr_aug,legacy_native,tpr_at_tau,0.9656,0.9652,599.0,335.0,-0.00040000000000006697
+xlmr_aug,legacy_native,fpr_at_tau,0.0133,0.0134,599.0,335.0,0.00010000000000000113
+xlmr_aug,romanized_rule,auroc,0.9952,0.9952,628.0,335.0,0.0
+xlmr_aug,romanized_rule,tpr_at_tau,0.9656,0.9652,628.0,335.0,-0.00040000000000006697
+xlmr_aug,romanized_rule,fpr_at_tau,0.0218,0.0218,628.0,335.0,0.0
+xlmr_aug,romanized_org,auroc,0.9921,0.992,150.0,335.0,-9.999999999998899e-05
+xlmr_aug,romanized_org,tpr_at_tau,0.9656,0.9652,150.0,335.0,-0.00040000000000006697
+xlmr_aug,romanized_org,fpr_at_tau,0.0267,0.0267,150.0,335.0,0.0
+xlmr_aug,romanized_all,auroc,0.9946,0.9945,778.0,335.0,-9.999999999998899e-05
+xlmr_aug,romanized_all,tpr_at_tau,0.9656,0.9652,778.0,335.0,-0.00040000000000006697
+xlmr_aug,romanized_all,fpr_at_tau,0.0227,0.0227,778.0,335.0,0.0
+xlmr_aug,banglish_native,auroc,0.9983,0.997,150.0,38.0,-0.0012999999999999678
+xlmr_aug,banglish_native,tpr_at_tau,1.0,1.0,150.0,38.0,0.0
+xlmr_aug,banglish_native,fpr_at_tau,0.0267,0.0267,150.0,38.0,0.0
+xlmr_aug,mixed_pool,auroc,0.9974,0.9972,1377.0,712.0,-0.00019999999999997797
+xlmr_aug,mixed_pool,tpr_at_tau,0.9792,0.9775,1377.0,712.0,-0.0016999999999999238
+xlmr_aug,mixed_pool,fpr_at_tau,0.0186,0.0186,1377.0,712.0,0.0
+xlmr_aug,human FPR [native],auroc,,,599.0,0.0,
+xlmr_aug,human FPR [native],tpr_at_tau,,,599.0,0.0,
+xlmr_aug,human FPR [native],fpr_at_tau,0.0133,0.0134,599.0,0.0,0.00010000000000000113
+xlmr_aug,human FPR [romanized_rule],auroc,,,628.0,0.0,
+xlmr_aug,human FPR [romanized_rule],tpr_at_tau,,,628.0,0.0,
+xlmr_aug,human FPR [romanized_rule],fpr_at_tau,0.0218,0.0218,628.0,0.0,0.0
+xlmr_aug,human FPR [organic_banglish],auroc,,,150.0,0.0,
+xlmr_aug,human FPR [organic_banglish],tpr_at_tau,,,150.0,0.0,
+xlmr_aug,human FPR [organic_banglish],fpr_at_tau,0.0267,0.0267,150.0,0.0,0.0
+xlmr_augind,clean_native,auroc,0.9994,0.9994,599.0,339.0,0.0
+xlmr_augind,clean_native,tpr_at_tau,0.9854,0.9853,599.0,339.0,-0.00010000000000010001
+xlmr_augind,clean_native,fpr_at_tau,0.0156,0.0156,599.0,339.0,0.0
+xlmr_augind,paraphrase,auroc,0.9997,0.9997,599.0,269.0,0.0
+xlmr_augind,paraphrase,tpr_at_tau,0.9914,0.9913,599.0,269.0,-9.999999999998899e-05
+xlmr_augind,paraphrase,fpr_at_tau,0.0156,0.0156,599.0,269.0,0.0
+xlmr_augind,backtrans,auroc,0.998,0.998,599.0,339.0,0.0
+xlmr_augind,backtrans,tpr_at_tau,0.9466,0.9459,599.0,339.0,-0.0007000000000000339
+xlmr_augind,backtrans,fpr_at_tau,0.0156,0.0156,599.0,339.0,0.0
+xlmr_augind,codemix,auroc,0.9957,0.9956,599.0,316.0,-9.999999999998899e-05
+xlmr_augind,codemix,tpr_at_tau,0.9021,0.9008,599.0,316.0,-0.0012999999999999678
+xlmr_augind,codemix,fpr_at_tau,0.0156,0.0156,599.0,316.0,0.0
+xlmr_augind,legacy_native,auroc,0.9912,0.9911,599.0,335.0,-9.999999999998899e-05
+xlmr_augind,legacy_native,tpr_at_tau,0.8033,0.801,599.0,335.0,-0.0022999999999999687
+xlmr_augind,legacy_native,fpr_at_tau,0.0156,0.0156,599.0,335.0,0.0
+xlmr_augind,romanized_rule,auroc,0.9942,0.9941,628.0,335.0,-9.999999999998899e-05
+xlmr_augind,romanized_rule,tpr_at_tau,0.8033,0.801,628.0,335.0,-0.0022999999999999687
+xlmr_augind,romanized_rule,fpr_at_tau,0.0085,0.0085,628.0,335.0,0.0
+xlmr_augind,romanized_org,auroc,0.9848,0.9847,150.0,335.0,-9.999999999998899e-05
+xlmr_augind,romanized_org,tpr_at_tau,0.8033,0.801,150.0,335.0,-0.0022999999999999687
+xlmr_augind,romanized_org,fpr_at_tau,0.0222,0.0222,150.0,335.0,0.0
+xlmr_augind,romanized_all,auroc,0.9924,0.9923,778.0,335.0,-9.999999999998899e-05
+xlmr_augind,romanized_all,tpr_at_tau,0.8033,0.801,778.0,335.0,-0.0022999999999999687
+xlmr_augind,romanized_all,fpr_at_tau,0.0111,0.0111,778.0,335.0,0.0
+xlmr_augind,banglish_native,auroc,0.9978,0.9977,150.0,38.0,-9.999999999998899e-05
+xlmr_augind,banglish_native,tpr_at_tau,1.0,1.0,150.0,38.0,0.0
+xlmr_augind,banglish_native,fpr_at_tau,0.0222,0.0222,150.0,38.0,0.0
+xlmr_augind,mixed_pool,auroc,0.996,0.9957,1377.0,712.0,-0.00029999999999996696
+xlmr_augind,mixed_pool,tpr_at_tau,0.9068,0.8993,1377.0,712.0,-0.007500000000000062
+xlmr_augind,mixed_pool,fpr_at_tau,0.0131,0.0131,1377.0,712.0,0.0
+xlmr_augind,human FPR [native],auroc,,,599.0,0.0,
+xlmr_augind,human FPR [native],tpr_at_tau,,,599.0,0.0,
+xlmr_augind,human FPR [native],fpr_at_tau,0.0156,0.0156,599.0,0.0,0.0
+xlmr_augind,human FPR [romanized_rule],auroc,,,628.0,0.0,
+xlmr_augind,human FPR [romanized_rule],tpr_at_tau,,,628.0,0.0,
+xlmr_augind,human FPR [romanized_rule],fpr_at_tau,0.0085,0.0085,628.0,0.0,0.0
+xlmr_augind,human FPR [organic_banglish],auroc,,,150.0,0.0,
+xlmr_augind,human FPR [organic_banglish],tpr_at_tau,,,150.0,0.0,
+xlmr_augind,human FPR [organic_banglish],fpr_at_tau,0.0222,0.0222,150.0,0.0,0.0
+xlmr,clean_native,auroc,0.9992,0.9992,599.0,339.0,0.0
+xlmr,clean_native,tpr_at_tau,0.9864,0.9862,599.0,339.0,-0.000200000000000089
+xlmr,clean_native,fpr_at_tau,0.015,0.015,599.0,339.0,0.0
+xlmr,paraphrase,auroc,0.9997,0.9997,599.0,269.0,0.0
+xlmr,paraphrase,tpr_at_tau,0.9951,0.995,599.0,269.0,-9.999999999998899e-05
+xlmr,paraphrase,fpr_at_tau,0.015,0.015,599.0,269.0,0.0
+xlmr,backtrans,auroc,0.9985,0.9985,599.0,339.0,0.0
+xlmr,backtrans,tpr_at_tau,0.9631,0.9626,599.0,339.0,-0.0004999999999999449
+xlmr,backtrans,fpr_at_tau,0.015,0.015,599.0,339.0,0.0
+xlmr,codemix,auroc,0.9966,0.9965,599.0,316.0,-9.999999999998899e-05
+xlmr,codemix,tpr_at_tau,0.9219,0.9209,599.0,316.0,-0.0010000000000000009
+xlmr,codemix,fpr_at_tau,0.015,0.015,599.0,316.0,0.0
+xlmr,legacy_native,auroc,0.4257,0.423,599.0,335.0,-0.0027000000000000357
+xlmr,legacy_native,tpr_at_tau,0.0138,0.0139,599.0,335.0,9.99999999999994e-05
+xlmr,legacy_native,fpr_at_tau,0.015,0.015,599.0,335.0,0.0
+xlmr,romanized_rule,auroc,0.8806,0.8793,628.0,335.0,-0.0013000000000000789
+xlmr,romanized_rule,tpr_at_tau,0.0138,0.0139,628.0,335.0,9.99999999999994e-05
+xlmr,romanized_rule,fpr_at_tau,0.0,0.0,628.0,335.0,0.0
+xlmr,romanized_org,auroc,0.4988,0.4969,150.0,335.0,-0.0019000000000000128
+xlmr,romanized_org,tpr_at_tau,0.0138,0.0139,150.0,335.0,9.99999999999994e-05
+xlmr,romanized_org,fpr_at_tau,0.0133,0.0133,150.0,335.0,0.0
+xlmr,romanized_all,auroc,0.807,0.8056,778.0,335.0,-0.0014000000000000679
+xlmr,romanized_all,tpr_at_tau,0.0138,0.0139,778.0,335.0,9.99999999999994e-05
+xlmr,romanized_all,fpr_at_tau,0.0026,0.0026,778.0,335.0,0.0
+xlmr,banglish_native,auroc,0.9972,0.997,150.0,38.0,-0.00019999999999997797
+xlmr,banglish_native,tpr_at_tau,0.9962,0.9912,150.0,38.0,-0.0050000000000000044
+xlmr,banglish_native,fpr_at_tau,0.0133,0.0133,150.0,38.0,0.0
+xlmr,mixed_pool,auroc,0.8414,0.8299,1377.0,712.0,-0.011500000000000066
+xlmr,mixed_pool,tpr_at_tau,0.5587,0.529,1377.0,712.0,-0.02969999999999995
+xlmr,mixed_pool,fpr_at_tau,0.008,0.008,1377.0,712.0,0.0
+xlmr,human FPR [native],auroc,,,599.0,0.0,
+xlmr,human FPR [native],tpr_at_tau,,,599.0,0.0,
+xlmr,human FPR [native],fpr_at_tau,0.015,0.015,599.0,0.0,0.0
+xlmr,human FPR [romanized_rule],auroc,,,628.0,0.0,
+xlmr,human FPR [romanized_rule],tpr_at_tau,,,628.0,0.0,
+xlmr,human FPR [romanized_rule],fpr_at_tau,0.0,0.0,628.0,0.0,0.0
+xlmr,human FPR [organic_banglish],auroc,,,150.0,0.0,
+xlmr,human FPR [organic_banglish],tpr_at_tau,,,150.0,0.0,
+xlmr,human FPR [organic_banglish],fpr_at_tau,0.0133,0.0133,150.0,0.0,0.0
+SARD-full,clean,auroc,0.9917054263565891,0.9904936535346163,149.0,377.0,-0.001211772821972823
+SARD-full,clean,tpr_at_val1,0.872093023255814,0.8541114058355438,149.0,377.0,-0.017981617420270157
+SARD-full,clean,fpr_at_val1,0.013333333333333334,0.013422818791946308,149.0,377.0,8.948545861297424e-05
+SARD-full,clean_native,auroc,0.9931243926141885,0.9930095932178181,119.0,339.0,-0.00011479939637037972
+SARD-full,clean_native,tpr_at_val1,0.8746355685131195,0.8731563421828908,119.0,339.0,-0.0014792263302286779
+SARD-full,clean_native,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,339.0,7.002801120448154e-05
+SARD-full,banglish_native,auroc,0.9839080459770115,0.9631578947368421,30.0,38.0,-0.020750151240169434
+SARD-full,banglish_native,tpr_at_val1,0.8620689655172413,0.6842105263157895,30.0,38.0,-0.17785843920145183
+SARD-full,banglish_native,fpr_at_val1,0.03333333333333333,0.03333333333333333,30.0,38.0,0.0
+SARD-full,paraphrase_vs_native_human,auroc,0.9937806372549021,0.9936584299147169,119.0,269.0,-0.00012220734018519863
+SARD-full,paraphrase_vs_native_human,tpr_at_val1,0.8786764705882353,0.8773234200743495,119.0,269.0,-0.0013530505138857896
+SARD-full,paraphrase_vs_native_human,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,269.0,7.002801120448154e-05
+SARD-full,backtrans_vs_native_human,auroc,0.9878765792031098,0.9877048164398502,119.0,339.0,-0.0001717627632595864
+SARD-full,backtrans_vs_native_human,tpr_at_val1,0.7988338192419825,0.7964601769911505,119.0,339.0,-0.002373642250832031
+SARD-full,backtrans_vs_native_human,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,339.0,7.002801120448154e-05
+SARD-full,codemix_vs_native_human,auroc,0.936875,0.9364961174343155,119.0,316.0,-0.00037888256568452405
+SARD-full,codemix_vs_native_human,tpr_at_val1,0.35,0.35443037974683544,119.0,316.0,0.004430379746835467
+SARD-full,codemix_vs_native_human,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,316.0,7.002801120448154e-05
+SARD-full,codemix_vs_codemixed_human,auroc,0.9606534090909091,0.9601553509781358,22.0,316.0,-0.0004980581127733696
+SARD-full,codemix_vs_codemixed_human,tpr_at_val1,0.35,0.35443037974683544,22.0,316.0,0.004430379746835467
+SARD-full,codemix_vs_codemixed_human,fpr_at_val1,0.0,0.0,22.0,316.0,0.0
+SARD-full,translit_vs_native_human,auroc,0.9080875122910521,0.9076382791922739,119.0,335.0,-0.00044923309877820117
+SARD-full,translit_vs_native_human,tpr_at_val1,0.05604719764011799,0.056716417910447764,119.0,335.0,0.0006692202703297706
+SARD-full,translit_vs_native_human,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,335.0,7.002801120448154e-05
+SARD-full,translit_romanized_rule,auroc,0.9212881022615536,0.9209833187006147,119.0,335.0,-0.0003047835609388816
+SARD-full,translit_romanized_rule,tpr_at_val1,0.05604719764011799,0.056716417910447764,119.0,335.0,0.0006692202703297706
+SARD-full,translit_romanized_rule,fpr_at_val1,0.0,0.0,119.0,335.0,0.0
+SARD-full,translit_romanized_rule_submitted_controls,auroc,0.8891698272229246,0.8893390191897654,28.0,335.0,0.0001691919668408426
+SARD-full,translit_romanized_rule_submitted_controls,tpr_at_val1,0.05604719764011799,0.056716417910447764,28.0,335.0,0.0006692202703297706
+SARD-full,translit_romanized_rule_submitted_controls,fpr_at_val1,0.0,0.0,28.0,335.0,0.0
+SARD-full,translit_romanized_org,auroc,0.8381514257620452,0.8379104477611939,30.0,335.0,-0.0002409780008512108
+SARD-full,translit_romanized_org,tpr_at_val1,0.05604719764011799,0.056716417910447764,30.0,335.0,0.0006692202703297706
+SARD-full,translit_romanized_org,fpr_at_val1,0.03333333333333333,0.03333333333333333,30.0,335.0,0.0
+SARD-full,translit_romanized_all,auroc,0.904660766961652,0.9042572373034158,149.0,335.0,-0.00040352965823620135
+SARD-full,translit_romanized_all,tpr_at_val1,0.05604719764011799,0.056716417910447764,149.0,335.0,0.0006692202703297706
+SARD-full,translit_romanized_all,fpr_at_val1,0.006666666666666667,0.006711409395973154,149.0,335.0,4.474272930648712e-05
+SARD-full,translit_mixed_pool,auroc,0.9548571979001107,0.9515501844709039,268.0,712.0,-0.0033070134292068065
+SARD-full,translit_mixed_pool,tpr_at_val1,0.5123537061118335,0.4789325842696629,268.0,712.0,-0.03342112184217061
+SARD-full,translit_mixed_pool,fpr_at_val1,0.007407407407407408,0.007462686567164179,268.0,712.0,5.527915975677127e-05
+SARD-full,clean_len_0-100,auroc,0.9836274509803923,0.9759524844270606,59.0,117.0,-0.0076749665533316636
+SARD-full,clean_len_0-100,tpr_at_val1,0.8470588235294118,0.7777777777777778,59.0,117.0,-0.06928104575163396
+SARD-full,clean_len_0-100,fpr_at_val1,0.016666666666666666,0.01694915254237288,59.0,117.0,0.00028248587570621486
+SARD-full,clean_len_100-200,auroc,0.9870689655172413,0.9870689655172413,8.0,29.0,0.0
+SARD-full,clean_len_100-200,tpr_at_val1,0.896551724137931,0.896551724137931,8.0,29.0,0.0
+SARD-full,clean_len_100-200,fpr_at_val1,0.125,0.125,8.0,29.0,0.0
+SARD-full,clean_len_200-300,auroc,0.9983164983164984,0.9983164983164984,6.0,99.0,0.0
+SARD-full,clean_len_200-300,tpr_at_val1,0.8686868686868687,0.8686868686868687,6.0,99.0,0.0
+SARD-full,clean_len_200-300,fpr_at_val1,0.0,0.0,6.0,99.0,0.0
+SARD-full,clean_len_300-10000,auroc,0.996012759170654,0.996012759170654,76.0,132.0,0.0
+SARD-full,clean_len_300-10000,tpr_at_val1,0.9015151515151515,0.9015151515151515,76.0,132.0,0.0
+SARD-full,clean_len_300-10000,fpr_at_val1,0.0,0.0,76.0,132.0,0.0
+SARD-lite,clean,auroc,0.9630077519379845,0.9591974792159935,149.0,377.0,-0.0038102727219909704
+SARD-lite,clean,tpr_at_val1,0.4813953488372093,0.4827586206896552,149.0,377.0,0.0013632718524458909
+SARD-lite,clean,fpr_at_val1,0.013333333333333334,0.013422818791946308,149.0,377.0,8.948545861297424e-05
+SARD-lite,clean_native,auroc,0.9712827988338192,0.9709476711038398,119.0,339.0,-0.00033512772997934537
+SARD-lite,clean_native,tpr_at_val1,0.5102040816326531,0.5103244837758112,119.0,339.0,0.00012040214315811593
+SARD-lite,clean_native,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,339.0,7.002801120448154e-05
+SARD-lite,banglish_native,auroc,0.9275862068965517,0.8596491228070176,30.0,38.0,-0.06793708408953414
+SARD-lite,banglish_native,tpr_at_val1,0.367816091954023,0.23684210526315788,30.0,38.0,-0.1309739866908651
+SARD-lite,banglish_native,fpr_at_val1,0.03333333333333333,0.03333333333333333,30.0,38.0,0.0
+SARD-lite,paraphrase_vs_native_human,auroc,0.9701286764705883,0.9696666770797538,119.0,269.0,-0.0004619993908344666
+SARD-lite,paraphrase_vs_native_human,tpr_at_val1,0.5,0.49814126394052044,119.0,269.0,-0.0018587360594795599
+SARD-lite,paraphrase_vs_native_human,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,269.0,7.002801120448154e-05
+SARD-lite,backtrans_vs_native_human,auroc,0.9515063168124392,0.9508936317889988,119.0,339.0,-0.0006126850234404735
+SARD-lite,backtrans_vs_native_human,tpr_at_val1,0.44314868804664725,0.4424778761061947,119.0,339.0,-0.0006708119404525426
+SARD-lite,backtrans_vs_native_human,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,339.0,7.002801120448154e-05
+SARD-lite,codemix_vs_native_human,auroc,0.8204427083333334,0.8217742793319858,119.0,316.0,0.0013315709986523316
+SARD-lite,codemix_vs_native_human,tpr_at_val1,0.025,0.02531645569620253,119.0,316.0,0.00031645569620252986
+SARD-lite,codemix_vs_native_human,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,316.0,7.002801120448154e-05
+SARD-lite,codemix_vs_codemixed_human,auroc,0.8978693181818181,0.898590333716916,22.0,316.0,0.0007210155350978464
+SARD-lite,codemix_vs_codemixed_human,tpr_at_val1,0.025,0.02531645569620253,22.0,316.0,0.00031645569620252986
+SARD-lite,codemix_vs_codemixed_human,fpr_at_val1,0.0,0.0,22.0,316.0,0.0
+SARD-lite,translit_vs_native_human,auroc,0.9380285152409046,0.9374388561394705,119.0,335.0,-0.000589659101434048
+SARD-lite,translit_vs_native_human,tpr_at_val1,0.15339233038348082,0.15522388059701492,119.0,335.0,0.0018315502135340944
+SARD-lite,translit_vs_native_human,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,335.0,7.002801120448154e-05
+SARD-lite,translit_romanized_rule,auroc,0.9181661750245821,0.917897905430829,119.0,335.0,-0.0002682695937530344
+SARD-lite,translit_romanized_rule,tpr_at_val1,0.15339233038348082,0.15522388059701492,119.0,335.0,0.0018315502135340944
+SARD-lite,translit_romanized_rule,fpr_at_val1,0.0,0.0,119.0,335.0,0.0
+SARD-lite,translit_romanized_rule_submitted_controls,auroc,0.9207753898019386,0.9204690831556503,28.0,335.0,-0.0003063066462882791
+SARD-lite,translit_romanized_rule_submitted_controls,tpr_at_val1,0.15339233038348082,0.15522388059701492,28.0,335.0,0.0018315502135340944
+SARD-lite,translit_romanized_rule_submitted_controls,fpr_at_val1,0.0,0.0,28.0,335.0,0.0
+SARD-lite,translit_romanized_org,auroc,0.8833824975417895,0.8833830845771145,30.0,335.0,5.870353249060045e-07
+SARD-lite,translit_romanized_org,tpr_at_val1,0.15339233038348082,0.15522388059701492,30.0,335.0,0.0018315502135340944
+SARD-lite,translit_romanized_org,fpr_at_val1,0.03333333333333333,0.03333333333333333,30.0,335.0,0.0
+SARD-lite,translit_romanized_all,auroc,0.9112094395280236,0.9109486126414905,149.0,335.0,-0.00026082688653306096
+SARD-lite,translit_romanized_all,tpr_at_val1,0.15339233038348082,0.15522388059701492,149.0,335.0,0.0018315502135340944
+SARD-lite,translit_romanized_all,fpr_at_val1,0.006666666666666667,0.006711409395973154,149.0,335.0,4.474272930648712e-05
+SARD-lite,translit_mixed_pool,auroc,0.9447189712469297,0.9410217172564145,268.0,712.0,-0.003697253990515237
+SARD-lite,translit_mixed_pool,tpr_at_val1,0.3368010403120936,0.32865168539325845,268.0,712.0,-0.008149354918835172
+SARD-lite,translit_mixed_pool,fpr_at_val1,0.007407407407407408,0.007462686567164179,268.0,712.0,5.527915975677127e-05
+SARD-lite,clean_len_0-100,auroc,0.9559803921568628,0.9406055338258729,59.0,117.0,-0.015374858330989949
+SARD-lite,clean_len_0-100,tpr_at_val1,0.4411764705882353,0.42735042735042733,59.0,117.0,-0.01382604323780795
+SARD-lite,clean_len_0-100,fpr_at_val1,0.016666666666666666,0.01694915254237288,59.0,117.0,0.00028248587570621486
+SARD-lite,clean_len_100-200,auroc,0.9224137931034483,0.9224137931034483,8.0,29.0,0.0
+SARD-lite,clean_len_100-200,tpr_at_val1,0.5517241379310345,0.5517241379310345,8.0,29.0,0.0
+SARD-lite,clean_len_100-200,fpr_at_val1,0.125,0.125,8.0,29.0,0.0
+SARD-lite,clean_len_200-300,auroc,0.9175084175084176,0.9175084175084176,6.0,99.0,0.0
+SARD-lite,clean_len_200-300,tpr_at_val1,0.6060606060606061,0.6060606060606061,6.0,99.0,0.0
+SARD-lite,clean_len_200-300,fpr_at_val1,0.0,0.0,6.0,99.0,0.0
+SARD-lite,clean_len_300-10000,auroc,0.9779704944178628,0.9779704944178628,76.0,132.0,0.0
+SARD-lite,clean_len_300-10000,tpr_at_val1,0.42424242424242425,0.42424242424242425,76.0,132.0,0.0
+SARD-lite,clean_len_300-10000,fpr_at_val1,0.0,0.0,76.0,132.0,0.0
+SARD-lite+extra,clean,auroc,0.9751410852713177,0.9722423886136422,749.0,377.0,-0.0028986966576755036
+SARD-lite+extra,clean,tpr_at_val1,0.5255813953488372,0.5039787798408488,749.0,377.0,-0.021602615507988365
+SARD-lite+extra,clean,fpr_at_val1,0.005333333333333333,0.0053404539385847796,749.0,377.0,7.1206052514464005e-06
+SARD-lite+extra,clean_native,auroc,0.9777551020408163,0.9776077139381762,599.0,339.0,-0.00014738810264003366
+SARD-lite+extra,clean_native,tpr_at_val1,0.5393586005830904,0.5398230088495575,599.0,339.0,0.0004644082664670979
+SARD-lite+extra,clean_native,fpr_at_val1,0.005,0.005008347245409015,599.0,339.0,8.347245409014853e-06
+SARD-lite+extra,banglish_native,auroc,0.965823754789272,0.9303508771929825,150.0,38.0,-0.035472877596289476
+SARD-lite+extra,banglish_native,tpr_at_val1,0.47126436781609193,0.18421052631578946,150.0,38.0,-0.28705384150030244
+SARD-lite+extra,banglish_native,fpr_at_val1,0.006666666666666667,0.006666666666666667,150.0,38.0,0.0
+SARD-lite+extra,paraphrase_vs_native_human,auroc,0.9755147058823529,0.9753554561195549,599.0,269.0,-0.0001592497627980194
+SARD-lite+extra,paraphrase_vs_native_human,tpr_at_val1,0.5110294117647058,0.5092936802973977,599.0,269.0,-0.0017357314673080992
+SARD-lite+extra,paraphrase_vs_native_human,fpr_at_val1,0.005,0.005008347245409015,599.0,269.0,8.347245409014853e-06
+SARD-lite+extra,backtrans_vs_native_human,auroc,0.9603595724003888,0.9602730214073605,599.0,339.0,-8.655099302834479e-05
+SARD-lite+extra,backtrans_vs_native_human,tpr_at_val1,0.446064139941691,0.44542772861356933,599.0,339.0,-0.0006364113281216444
+SARD-lite+extra,backtrans_vs_native_human,fpr_at_val1,0.005,0.005008347245409015,599.0,339.0,8.347245409014853e-06
+SARD-lite+extra,codemix_vs_native_human,auroc,0.8424895833333333,0.8443185900551552,599.0,316.0,0.0018290067218218464
+SARD-lite+extra,codemix_vs_native_human,tpr_at_val1,0.01875,0.0189873417721519,599.0,316.0,0.0002373417721519
+SARD-lite+extra,codemix_vs_native_human,fpr_at_val1,0.005,0.005008347245409015,599.0,316.0,8.347245409014853e-06
+SARD-lite+extra,codemix_vs_codemixed_human,auroc,0.9166193181818182,0.9178653624856156,22.0,316.0,0.0012460443037973779
+SARD-lite+extra,codemix_vs_codemixed_human,tpr_at_val1,0.01875,0.0189873417721519,22.0,316.0,0.0002373417721519
+SARD-lite+extra,codemix_vs_codemixed_human,fpr_at_val1,0.0,0.0,22.0,316.0,0.0
+SARD-lite+extra,translit_vs_native_human,auroc,0.9486184857423795,0.9485361174096131,599.0,335.0,-8.236833276642486e-05
+SARD-lite+extra,translit_vs_native_human,tpr_at_val1,0.1976401179941003,0.19701492537313434,599.0,335.0,-0.0006251926209659697
+SARD-lite+extra,translit_vs_native_human,fpr_at_val1,0.005,0.005008347245409015,599.0,335.0,8.347245409014853e-06
+SARD-lite+extra,translit_romanized_rule,auroc,0.9388298918387413,0.9385642737896496,599.0,335.0,-0.0002656180490917537
+SARD-lite+extra,translit_romanized_rule,tpr_at_val1,0.1976401179941003,0.19701492537313434,599.0,335.0,-0.0006251926209659697
+SARD-lite+extra,translit_romanized_rule,fpr_at_val1,0.0016666666666666668,0.001669449081803005,599.0,335.0,2.7824151363382843e-06
+SARD-lite+extra,translit_romanized_rule_submitted_controls,auroc,0.9190897597977243,0.9181236673773987,28.0,335.0,-0.0009660924203256371
+SARD-lite+extra,translit_romanized_rule_submitted_controls,tpr_at_val1,0.1976401179941003,0.19701492537313434,28.0,335.0,-0.0006251926209659697
+SARD-lite+extra,translit_romanized_rule_submitted_controls,fpr_at_val1,0.0,0.0,28.0,335.0,0.0
+SARD-lite+extra,translit_romanized_org,auroc,0.9523893805309734,0.952179104477612,150.0,335.0,-0.00021027605336143562
+SARD-lite+extra,translit_romanized_org,tpr_at_val1,0.1976401179941003,0.19701492537313434,150.0,335.0,-0.0006251926209659697
+SARD-lite+extra,translit_romanized_org,fpr_at_val1,0.006666666666666667,0.006666666666666667,150.0,335.0,0.0
+SARD-lite+extra,translit_romanized_all,auroc,0.9415417895771877,0.9412908753960505,749.0,335.0,-0.0002509141811372073
+SARD-lite+extra,translit_romanized_all,tpr_at_val1,0.1976401179941003,0.19701492537313434,749.0,335.0,-0.0006251926209659697
+SARD-lite+extra,translit_romanized_all,fpr_at_val1,0.0026666666666666666,0.0026702269692923898,749.0,335.0,3.5603026257232002e-06
+SARD-lite+extra,translit_mixed_pool,auroc,0.960380484515725,0.9576890857866835,1348.0,712.0,-0.00269139872904145
+SARD-lite+extra,translit_mixed_pool,tpr_at_val1,0.3810143042912874,0.3595505617977528,1348.0,712.0,-0.02146374249353461
+SARD-lite+extra,translit_mixed_pool,fpr_at_val1,0.003703703703703704,0.00370919881305638,1348.0,712.0,5.495109352676112e-06
+SARD-lite+extra,clean_len_0-100,auroc,0.9771022502960917,0.9685170796281907,297.0,117.0,-0.008585170667900988
+SARD-lite+extra,clean_len_0-100,tpr_at_val1,0.5117647058823529,0.4358974358974359,297.0,117.0,-0.075867269984917
+SARD-lite+extra,clean_len_0-100,fpr_at_val1,0.003355704697986577,0.003367003367003367,297.0,117.0,1.1298669016789747e-05
+SARD-lite+extra,clean_len_100-200,auroc,0.9630973986690865,0.9630973986690865,57.0,29.0,0.0
+SARD-lite+extra,clean_len_100-200,tpr_at_val1,0.5862068965517241,0.5862068965517241,57.0,29.0,0.0
+SARD-lite+extra,clean_len_100-200,fpr_at_val1,0.017543859649122806,0.017543859649122806,57.0,29.0,0.0
+SARD-lite+extra,clean_len_200-300,auroc,0.9565095398428731,0.9565095398428731,36.0,99.0,0.0
+SARD-lite+extra,clean_len_200-300,tpr_at_val1,0.5555555555555556,0.5555555555555556,36.0,99.0,0.0
+SARD-lite+extra,clean_len_200-300,fpr_at_val1,0.027777777777777776,0.027777777777777776,36.0,99.0,0.0
+SARD-lite+extra,clean_len_300-10000,auroc,0.9767662699417574,0.9767662699417574,359.0,132.0,0.0
+SARD-lite+extra,clean_len_300-10000,tpr_at_val1,0.5075757575757576,0.5075757575757576,359.0,132.0,0.0
+SARD-lite+extra,clean_len_300-10000,fpr_at_val1,0.002785515320334262,0.002785515320334262,359.0,132.0,0.0
+SARD-lite,clean_length_matched_pairs,auroc,0.9287398593834505,0.9320687544413878,377.0,377.0,0.00332889505793732
+SARD-lite,clean_length_matched_pairs,tpr_at_val1,0.4697674418604651,0.48010610079575594,377.0,377.0,0.010338658935290845
+SARD-lite,clean_length_matched_pairs,fpr_at_val1,0.013953488372093023,0.007957559681697613,377.0,377.0,-0.00599592869039541
+SARD-lite,clean_length_matched_pairs_wiki,auroc,0.9238119834710744,0.9238119834710744,88.0,88.0,0.0
+SARD-lite,clean_length_matched_pairs_wiki,tpr_at_val1,0.6590909090909091,0.6590909090909091,88.0,88.0,0.0
+SARD-lite,clean_length_matched_pairs_wiki,fpr_at_val1,0.022727272727272728,0.022727272727272728,88.0,88.0,0.0
+SARD-lite,clean_length_matched_pairs_news,auroc,0.9375192366882118,0.9375192366882118,114.0,114.0,0.0
+SARD-lite,clean_length_matched_pairs_news,tpr_at_val1,0.4298245614035088,0.4298245614035088,114.0,114.0,0.0
+SARD-lite,clean_length_matched_pairs_news,fpr_at_val1,0.0,0.0,114.0,114.0,0.0
+SARD-lite,clean_length_matched_pairs_qa_blog,auroc,0.9763544536271809,0.9763544536271809,66.0,66.0,0.0
+SARD-lite,clean_length_matched_pairs_qa_blog,tpr_at_val1,0.4696969696969697,0.4696969696969697,66.0,66.0,0.0
+SARD-lite,clean_length_matched_pairs_qa_blog,fpr_at_val1,0.015151515151515152,0.015151515151515152,66.0,66.0,0.0
+SARD-lite,clean_length_matched_pairs_social_short,auroc,0.9468444444444444,0.9523903987304105,71.0,71.0,0.005545954285966159
+SARD-lite,clean_length_matched_pairs_social_short,tpr_at_val1,0.5066666666666667,0.5070422535211268,71.0,71.0,0.0003755868544600416
+SARD-lite,clean_length_matched_pairs_social_short,fpr_at_val1,0.0,0.0,71.0,71.0,0.0
+SARD-lite,clean_length_matched_pairs_banglish,auroc,0.8910027744748316,0.9141274238227146,38.0,38.0,0.023124649347883053
+SARD-lite,clean_length_matched_pairs_banglish,tpr_at_val1,0.2988505747126437,0.18421052631578946,38.0,38.0,-0.11464004839685424
+SARD-lite,clean_length_matched_pairs_banglish,fpr_at_val1,0.034482758620689655,0.0,38.0,38.0,-0.034482758620689655
+SARD-lite+extra,clean_length_matched_pairs,auroc,0.9456354786371011,0.9461826931871751,377.0,377.0,0.0005472145500740044
+SARD-lite+extra,clean_length_matched_pairs,tpr_at_val1,0.49534883720930234,0.5013262599469496,377.0,377.0,0.005977422737647231
+SARD-lite+extra,clean_length_matched_pairs,fpr_at_val1,0.004651162790697674,0.005305039787798408,377.0,377.0,0.0006538769971007339
+SARD-lite+extra,clean_length_matched_pairs_wiki,auroc,0.9387913223140497,0.9387913223140497,88.0,88.0,0.0
+SARD-lite+extra,clean_length_matched_pairs_wiki,tpr_at_val1,0.6818181818181818,0.6818181818181818,88.0,88.0,0.0
+SARD-lite+extra,clean_length_matched_pairs_wiki,fpr_at_val1,0.011363636363636364,0.011363636363636364,88.0,88.0,0.0
+SARD-lite+extra,clean_length_matched_pairs_news,auroc,0.950984918436442,0.950984918436442,114.0,114.0,0.0
+SARD-lite+extra,clean_length_matched_pairs_news,tpr_at_val1,0.4473684210526316,0.4473684210526316,114.0,114.0,0.0
+SARD-lite+extra,clean_length_matched_pairs_news,fpr_at_val1,0.0,0.0,114.0,114.0,0.0
+SARD-lite+extra,clean_length_matched_pairs_qa_blog,auroc,0.971763085399449,0.971763085399449,66.0,66.0,0.0
+SARD-lite+extra,clean_length_matched_pairs_qa_blog,tpr_at_val1,0.48484848484848486,0.48484848484848486,66.0,66.0,0.0
+SARD-lite+extra,clean_length_matched_pairs_qa_blog,fpr_at_val1,0.015151515151515152,0.015151515151515152,66.0,66.0,0.0
+SARD-lite+extra,clean_length_matched_pairs_social_short,auroc,0.9690666666666667,0.9706407458837533,71.0,71.0,0.0015740792170865214
+SARD-lite+extra,clean_length_matched_pairs_social_short,tpr_at_val1,0.56,0.5633802816901409,71.0,71.0,0.0033802816901408184
+SARD-lite+extra,clean_length_matched_pairs_social_short,fpr_at_val1,0.0,0.0,71.0,71.0,0.0
+SARD-lite+extra,clean_length_matched_pairs_banglish,auroc,0.9272030651340996,0.9626038781163435,38.0,38.0,0.03540081298224396
+SARD-lite+extra,clean_length_matched_pairs_banglish,tpr_at_val1,0.3218390804597701,0.15789473684210525,38.0,38.0,-0.16394434361766486
+SARD-lite+extra,clean_length_matched_pairs_banglish,fpr_at_val1,0.0,0.0,38.0,38.0,0.0
+SARD-lite (length-matched training),clean_length_matched_pairs,auroc,0.9451974040021632,0.9485959937802981,377.0,377.0,0.0033985897781348973
+SARD-lite (length-matched training),clean_length_matched_pairs,tpr_at_val1,0.3930232558139535,0.3713527851458886,377.0,377.0,-0.02167047066806488
+SARD-lite (length-matched training),clean_length_matched_pairs,fpr_at_val1,0.002325581395348837,0.002652519893899204,377.0,377.0,0.00032693849855036693
+SARD-lite (length-matched training),clean_length_matched_pairs_wiki,auroc,0.9402117768595042,0.9402117768595042,88.0,88.0,0.0
+SARD-lite (length-matched training),clean_length_matched_pairs_wiki,tpr_at_val1,0.5,0.5,88.0,88.0,0.0
+SARD-lite (length-matched training),clean_length_matched_pairs_wiki,fpr_at_val1,0.0,0.0,88.0,88.0,0.0
+SARD-lite (length-matched training),clean_length_matched_pairs_news,auroc,0.9446752847029855,0.9446752847029855,114.0,114.0,0.0
+SARD-lite (length-matched training),clean_length_matched_pairs_news,tpr_at_val1,0.34210526315789475,0.34210526315789475,114.0,114.0,0.0
+SARD-lite (length-matched training),clean_length_matched_pairs_news,fpr_at_val1,0.0,0.0,114.0,114.0,0.0
+SARD-lite (length-matched training),clean_length_matched_pairs_qa_blog,auroc,0.9660238751147843,0.9660238751147843,66.0,66.0,0.0
+SARD-lite (length-matched training),clean_length_matched_pairs_qa_blog,tpr_at_val1,0.4393939393939394,0.4393939393939394,66.0,66.0,0.0
+SARD-lite (length-matched training),clean_length_matched_pairs_qa_blog,fpr_at_val1,0.015151515151515152,0.015151515151515152,66.0,66.0,0.0
+SARD-lite (length-matched training),clean_length_matched_pairs_social_short,auroc,0.9674666666666666,0.9680618924816504,71.0,71.0,0.0005952258149838352
+SARD-lite (length-matched training),clean_length_matched_pairs_social_short,tpr_at_val1,0.3466666666666667,0.3380281690140845,71.0,71.0,-0.008638497652582178
+SARD-lite (length-matched training),clean_length_matched_pairs_social_short,fpr_at_val1,0.0,0.0,71.0,71.0,0.0
+SARD-lite (length-matched training),clean_length_matched_pairs_banglish,auroc,0.9278636543797067,0.9570637119113573,38.0,38.0,0.02920005753165056
+SARD-lite (length-matched training),clean_length_matched_pairs_banglish,tpr_at_val1,0.3563218390804598,0.10526315789473684,38.0,38.0,-0.25105868118572294
+SARD-lite (length-matched training),clean_length_matched_pairs_banglish,fpr_at_val1,0.0,0.0,38.0,38.0,0.0
+SARD-full (in-domain social_short),clean_in_domain_social_short,auroc,0.9800000000000001,0.9786304031083051,29.0,71.0,-0.001369596891695024
+SARD-full (in-domain social_short),clean_in_domain_social_short,tpr_at_val1,0.8133333333333334,0.8028169014084507,29.0,71.0,-0.010516431924882608
+SARD-full (in-domain social_short),clean_in_domain_social_short,fpr_at_val1,0.0,0.0,29.0,71.0,0.0
+SARD-lite (in-domain social_short),clean_in_domain_social_short,auroc,0.9937777777777779,0.9932005828071879,29.0,71.0,-0.0005771949705899448
+SARD-lite (in-domain social_short),clean_in_domain_social_short,tpr_at_val1,0.8,0.7887323943661971,29.0,71.0,-0.011267605633802913
+SARD-lite (in-domain social_short),clean_in_domain_social_short,fpr_at_val1,0.0,0.0,29.0,71.0,0.0
+SARD-full (in-domain banglish),clean_in_domain_banglish,auroc,0.9869731800766284,0.9701754385964914,30.0,38.0,-0.01679774148013702
+SARD-full (in-domain banglish),clean_in_domain_banglish,tpr_at_val1,0.8735632183908046,0.7105263157894737,30.0,38.0,-0.16303690260133097
+SARD-full (in-domain banglish),clean_in_domain_banglish,fpr_at_val1,0.03333333333333333,0.03333333333333333,30.0,38.0,0.0
+SARD-lite (in-domain banglish),clean_in_domain_banglish,auroc,0.938697318007663,0.8859649122807018,30.0,38.0,-0.05273240572696114
+SARD-lite (in-domain banglish),clean_in_domain_banglish,tpr_at_val1,0.3103448275862069,0.2631578947368421,30.0,38.0,-0.047186932849364815
+SARD-lite (in-domain banglish),clean_in_domain_banglish,fpr_at_val1,0.0,0.0,30.0,38.0,0.0
+ablation SARD-full (F1-F4),clean_native,auroc,0.9936103012633625,0.9935301554250018,119.0,339.0,-8.014583836069011e-05
+ablation SARD-full (F1-F4),clean_native,tpr_at_val1,0.8454810495626822,0.8436578171091446,119.0,339.0,-0.0018232324535376598
+ablation SARD-full (F1-F4),clean_native,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,339.0,7.002801120448154e-05
+ablation SARD-full (F1-F4),paraphrase,auroc,0.9935049019607843,0.993408515822686,119.0,269.0,-9.638613809836993e-05
+ablation SARD-full (F1-F4),paraphrase,tpr_at_val1,0.875,0.8736059479553904,119.0,269.0,-0.0013940520446096283
+ablation SARD-full (F1-F4),paraphrase,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,269.0,7.002801120448154e-05
+ablation SARD-full (F1-F4),translit_romanized_rule,auroc,0.9230334316617502,0.9228144989339019,119.0,335.0,-0.00021893272784834217
+ablation SARD-full (F1-F4),translit_romanized_rule,tpr_at_val1,0.038348082595870206,0.03880597014925373,119.0,335.0,0.0004578875533835236
+ablation SARD-full (F1-F4),translit_romanized_rule,fpr_at_val1,0.0,0.0,119.0,335.0,0.0
+ablation SARD-lite (F2+F4),clean_native,auroc,0.9712827988338192,0.9709476711038398,119.0,339.0,-0.00033512772997934537
+ablation SARD-lite (F2+F4),clean_native,tpr_at_val1,0.5102040816326531,0.5103244837758112,119.0,339.0,0.00012040214315811593
+ablation SARD-lite (F2+F4),clean_native,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,339.0,7.002801120448154e-05
+ablation SARD-lite (F2+F4),paraphrase,auroc,0.9701286764705883,0.9696666770797538,119.0,269.0,-0.0004619993908344666
+ablation SARD-lite (F2+F4),paraphrase,tpr_at_val1,0.5,0.49814126394052044,119.0,269.0,-0.0018587360594795599
+ablation SARD-lite (F2+F4),paraphrase,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,269.0,7.002801120448154e-05
+ablation SARD-lite (F2+F4),translit_romanized_rule,auroc,0.9181661750245821,0.917897905430829,119.0,335.0,-0.0002682695937530344
+ablation SARD-lite (F2+F4),translit_romanized_rule,tpr_at_val1,0.15339233038348082,0.15522388059701492,119.0,335.0,0.0018315502135340944
+ablation SARD-lite (F2+F4),translit_romanized_rule,fpr_at_val1,0.0,0.0,119.0,335.0,0.0
+ablation without F1,clean_native,auroc,0.9808309037900875,0.980565677598473,119.0,339.0,-0.00026522619161450933
+ablation without F1,clean_native,tpr_at_val1,0.5510204081632653,0.551622418879056,119.0,339.0,0.0006020107157908017
+ablation without F1,clean_native,fpr_at_val1,0.0,0.0,119.0,339.0,0.0
+ablation without F1,paraphrase,auroc,0.9817708333333335,0.9814438786667083,119.0,269.0,-0.0003269546666251344
+ablation without F1,paraphrase,tpr_at_val1,0.5477941176470589,0.5464684014869888,119.0,269.0,-0.0013257161600700451
+ablation without F1,paraphrase,fpr_at_val1,0.0,0.0,119.0,269.0,0.0
+ablation without F1,translit_romanized_rule,auroc,0.9113077679449361,0.911074877712279,119.0,335.0,-0.0002328902326570459
+ablation without F1,translit_romanized_rule,tpr_at_val1,0.0,0.0,119.0,335.0,0.0
+ablation without F1,translit_romanized_rule,fpr_at_val1,0.0,0.0,119.0,335.0,0.0
+ablation without F2,clean_native,auroc,0.9737366375121478,0.9734761161101609,119.0,339.0,-0.00026052140198684626
+ablation without F2,clean_native,tpr_at_val1,0.8250728862973761,0.8289085545722714,119.0,339.0,0.003835668274895343
+ablation without F2,clean_native,fpr_at_val1,0.025,0.025210084033613446,119.0,339.0,0.00021008403361344463
+ablation without F2,paraphrase,auroc,0.9574754901960784,0.957983193277311,119.0,269.0,0.0005077030812326022
+ablation without F2,paraphrase,tpr_at_val1,0.7573529411764706,0.7657992565055762,119.0,269.0,0.00844631532910567
+ablation without F2,paraphrase,fpr_at_val1,0.025,0.025210084033613446,119.0,269.0,0.00021008403361344463
+ablation without F2,translit_romanized_rule,auroc,0.5631268436578171,0.5646807976922112,119.0,335.0,0.0015539540343941782
+ablation without F2,translit_romanized_rule,tpr_at_val1,0.05309734513274336,0.05373134328358209,119.0,335.0,0.0006339981508387271
+ablation without F2,translit_romanized_rule,fpr_at_val1,0.03333333333333333,0.03361344537815126,119.0,335.0,0.0002801120448179262
+ablation without F3,clean_native,auroc,0.9919825072886297,0.9918693140973204,119.0,339.0,-0.00011319319130931316
+ablation without F3,clean_native,tpr_at_val1,0.8046647230320699,0.8053097345132744,119.0,339.0,0.0006450114812044383
+ablation without F3,clean_native,fpr_at_val1,0.0,0.0,119.0,339.0,0.0
+ablation without F3,paraphrase,auroc,0.9920036764705882,0.991846552747493,119.0,269.0,-0.00015712372309517608
+ablation without F3,paraphrase,tpr_at_val1,0.8419117647058824,0.8401486988847584,119.0,269.0,-0.0017630658211239547
+ablation without F3,paraphrase,fpr_at_val1,0.0,0.0,119.0,269.0,0.0
+ablation without F3,translit_romanized_rule,auroc,0.929228121927237,0.9288599021698232,119.0,335.0,-0.0003682197574138568
+ablation without F3,translit_romanized_rule,tpr_at_val1,0.0943952802359882,0.09253731343283582,119.0,335.0,-0.0018579668031523805
+ablation without F3,translit_romanized_rule,fpr_at_val1,0.0,0.0,119.0,335.0,0.0
+ablation without F4,clean_native,auroc,0.9923712342079689,0.9922907215983738,119.0,339.0,-8.051260959507367e-05
+ablation without F4,clean_native,tpr_at_val1,0.8542274052478134,0.8525073746312685,119.0,339.0,-0.0017200306165449097
+ablation without F4,clean_native,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,339.0,7.002801120448154e-05
+ablation without F4,paraphrase,auroc,0.9928615196078431,0.992752491331105,119.0,269.0,-0.0001090282767380879
+ablation without F4,paraphrase,tpr_at_val1,0.8602941176470589,0.862453531598513,119.0,269.0,0.0021594139514541366
+ablation without F4,paraphrase,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,269.0,7.002801120448154e-05
+ablation without F4,translit_romanized_rule,auroc,0.9259587020648968,0.9258999122036874,119.0,335.0,-5.878986120944063e-05
+ablation without F4,translit_romanized_rule,tpr_at_val1,0.029498525073746312,0.029850746268656716,119.0,335.0,0.0003522211949104036
+ablation without F4,translit_romanized_rule,fpr_at_val1,0.0,0.0,119.0,335.0,0.0
+ablation F1 only,clean_native,auroc,0.941156462585034,0.9407054857341167,119.0,339.0,-0.0004509768509173284
+ablation F1 only,clean_native,tpr_at_val1,0.6034985422740525,0.6106194690265486,119.0,339.0,0.007120926752496093
+ablation F1 only,clean_native,fpr_at_val1,0.03333333333333333,0.03361344537815126,119.0,339.0,0.0002801120448179262
+ablation F1 only,paraphrase,auroc,0.9316789215686274,0.9324294773671551,119.0,269.0,0.0007505557985276745
+ablation F1 only,paraphrase,tpr_at_val1,0.5477941176470589,0.5539033457249071,119.0,269.0,0.0061092280778481944
+ablation F1 only,paraphrase,fpr_at_val1,0.03333333333333333,0.03361344537815126,119.0,269.0,0.0002801120448179262
+ablation F1 only,translit_romanized_rule,auroc,0.6241887905604719,0.6268907563025211,119.0,335.0,0.0027019657420491727
+ablation F1 only,translit_romanized_rule,tpr_at_val1,0.26843657817109146,0.2716417910447761,119.0,335.0,0.0032052128736846375
+ablation F1 only,translit_romanized_rule,fpr_at_val1,0.11666666666666667,0.11764705882352941,119.0,335.0,0.0009803921568627416
+ablation F2 only,clean_native,auroc,0.9645286686103012,0.9641307850573857,119.0,339.0,-0.00039788355291547894
+ablation F2 only,clean_native,tpr_at_val1,0.43440233236151604,0.4365781710914454,119.0,339.0,0.00217583872992938
+ablation F2 only,clean_native,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,339.0,7.002801120448154e-05
+ablation F2 only,paraphrase,auroc,0.9620098039215687,0.9614195120427353,119.0,269.0,-0.0005902918788333045
+ablation F2 only,paraphrase,tpr_at_val1,0.40441176470588236,0.4052044609665427,119.0,269.0,0.0007926962606603638
+ablation F2 only,paraphrase,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,269.0,7.002801120448154e-05
+ablation F2 only,translit_romanized_rule,auroc,0.9506391347099311,0.9503323717546721,119.0,335.0,-0.000306762955258999
+ablation F2 only,translit_romanized_rule,tpr_at_val1,0.415929203539823,0.41492537313432837,119.0,335.0,-0.0010038304054946212
+ablation F2 only,translit_romanized_rule,fpr_at_val1,0.016666666666666666,0.01680672268907563,119.0,335.0,0.0001400560224089631
+ablation F3 only,clean_native,auroc,0.7410349854227405,0.7396445303785231,119.0,339.0,-0.0013904550442174202
+ablation F3 only,clean_native,tpr_at_val1,0.14285714285714285,0.1415929203539823,119.0,339.0,-0.0012642225031605503
+ablation F3 only,clean_native,fpr_at_val1,0.0,0.0,119.0,339.0,0.0
+ablation F3 only,paraphrase,auroc,0.7645220588235294,0.7642060541688794,119.0,269.0,-0.00031600465464998173
+ablation F3 only,paraphrase,tpr_at_val1,0.11029411764705882,0.11152416356877323,119.0,269.0,0.0012300459217144122
+ablation F3 only,paraphrase,fpr_at_val1,0.0,0.0,119.0,269.0,0.0
+ablation F3 only,translit_romanized_rule,auroc,0.3675884955752212,0.3683557004891509,119.0,335.0,0.0007672049139296755
+ablation F3 only,translit_romanized_rule,tpr_at_val1,0.0,0.0,119.0,335.0,0.0
+ablation F3 only,translit_romanized_rule,fpr_at_val1,0.0,0.0,119.0,335.0,0.0
+ablation F4 only,clean_native,auroc,0.6272473275024295,0.6258149277410079,119.0,339.0,-0.001432399761421621
+ablation F4 only,clean_native,tpr_at_val1,0.037900874635568516,0.038348082595870206,119.0,339.0,0.0004472079603016904
+ablation F4 only,clean_native,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,339.0,7.002801120448154e-05
+ablation F4 only,paraphrase,auroc,0.6008578431372549,0.6019493299178407,119.0,269.0,0.001091486780585793
+ablation F4 only,paraphrase,tpr_at_val1,0.007352941176470588,0.007434944237918215,119.0,269.0,8.200306144762713e-05
+ablation F4 only,paraphrase,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,269.0,7.002801120448154e-05
+ablation F4 only,translit_romanized_rule,auroc,0.4485250737463127,0.4464191646807977,119.0,335.0,-0.0021059090655149992
+ablation F4 only,translit_romanized_rule,tpr_at_val1,0.05309734513274336,0.05373134328358209,119.0,335.0,0.0006339981508387271
+ablation F4 only,translit_romanized_rule,fpr_at_val1,0.075,0.07563025210084033,119.0,335.0,0.0006302521008403339
+leave_one_generator_out SARD-full,logo_gptoss,auroc,0.9373333333333334,0.9292251372788286,149.0,132.0,-0.008108196054504746
+leave_one_generator_out SARD-full,logo_gptoss,tpr_at_val1,0.44,0.38636363636363635,149.0,132.0,-0.05363636363636365
+leave_one_generator_out SARD-full,logo_gptoss,fpr_at_val1,0.006666666666666667,0.006711409395973154,149.0,132.0,4.474272930648712e-05
+leave_one_generator_out SARD-full,logo_mistral,auroc,0.9851960784313726,0.9855704697986577,149.0,120.0,0.0003743913672851207
+leave_one_generator_out SARD-full,logo_mistral,tpr_at_val1,0.6838235294117647,0.725,149.0,120.0,0.04117647058823526
+leave_one_generator_out SARD-full,logo_mistral,fpr_at_val1,0.006666666666666667,0.006711409395973154,149.0,120.0,4.474272930648712e-05
+leave_one_generator_out SARD-full,logo_llama8b,auroc,0.9021341463414635,0.9011308226994501,119.0,81.0,-0.0010033236420133873
+leave_one_generator_out SARD-full,logo_llama8b,tpr_at_val1,0.3170731707317073,0.32098765432098764,119.0,81.0,0.003914483589280315
+leave_one_generator_out SARD-full,logo_llama8b,fpr_at_val1,0.0,0.0,119.0,81.0,0.0
+leave_one_generator_out SARD-full,logo_claude,auroc,0.9245210727969349,0.9688202247191011,89.0,40.0,0.04429915192216627
+leave_one_generator_out SARD-full,logo_claude,tpr_at_val1,0.4482758620689655,0.65,89.0,40.0,0.2017241379310345
+leave_one_generator_out SARD-full,logo_claude,fpr_at_val1,0.0,0.0,89.0,40.0,0.0
+leave_one_generator_out SARD-lite,logo_gptoss,auroc,0.822577777777778,0.8130974171242628,149.0,132.0,-0.009480360653515207
+leave_one_generator_out SARD-lite,logo_gptoss,tpr_at_val1,0.3466666666666667,0.3333333333333333,149.0,132.0,-0.013333333333333364
+leave_one_generator_out SARD-lite,logo_gptoss,fpr_at_val1,0.02666666666666667,0.026845637583892617,149.0,132.0,0.0001789709172259485
+leave_one_generator_out SARD-lite,logo_mistral,auroc,0.9273529411764706,0.9355145413870245,149.0,120.0,0.008161600210553899
+leave_one_generator_out SARD-lite,logo_mistral,tpr_at_val1,0.25735294117647056,0.275,149.0,120.0,0.01764705882352946
+leave_one_generator_out SARD-lite,logo_mistral,fpr_at_val1,0.013333333333333334,0.013422818791946308,149.0,120.0,8.948545861297424e-05
+leave_one_generator_out SARD-lite,logo_llama8b,auroc,0.8797764227642276,0.8785143687104471,119.0,81.0,-0.001262054053780548
+leave_one_generator_out SARD-lite,logo_llama8b,tpr_at_val1,0.2682926829268293,0.2716049382716049,119.0,81.0,0.0033122553447756387
+leave_one_generator_out SARD-lite,logo_llama8b,fpr_at_val1,0.008333333333333333,0.008403361344537815,119.0,81.0,7.002801120448154e-05
+leave_one_generator_out SARD-lite,logo_claude,auroc,0.9204980842911877,0.9514044943820225,89.0,40.0,0.030906410090834724
+leave_one_generator_out SARD-lite,logo_claude,tpr_at_val1,0.25862068965517243,0.375,89.0,40.0,0.11637931034482757
+leave_one_generator_out SARD-lite,logo_claude,fpr_at_val1,0.0,0.0,89.0,40.0,0.0
+cross_domain SARD-full,news_to_news,auroc,0.9959064327485381,0.9959064327485381,30.0,114.0,0.0
+cross_domain SARD-full,news_to_news,tpr_at_val1,0.956140350877193,0.956140350877193,30.0,114.0,0.0
+cross_domain SARD-full,news_to_news,fpr_at_val1,0.03333333333333333,0.03333333333333333,30.0,114.0,0.0
+cross_domain SARD-full,news_to_wiki,auroc,0.9859848484848485,0.9859848484848485,30.0,88.0,0.0
+cross_domain SARD-full,news_to_wiki,tpr_at_val1,1.0,1.0,30.0,88.0,0.0
+cross_domain SARD-full,news_to_wiki,fpr_at_val1,0.7333333333333333,0.7333333333333333,30.0,88.0,0.0
+cross_domain SARD-full,news_to_qa_blog,auroc,0.991919191919192,0.991919191919192,30.0,66.0,0.0
+cross_domain SARD-full,news_to_qa_blog,tpr_at_val1,1.0,1.0,30.0,66.0,0.0
+cross_domain SARD-full,news_to_qa_blog,fpr_at_val1,0.16666666666666666,0.16666666666666666,30.0,66.0,0.0
+cross_domain SARD-full,news_to_social_short,auroc,0.37644444444444447,0.3569694026226324,29.0,71.0,-0.01947504182181209
+cross_domain SARD-full,news_to_social_short,tpr_at_val1,0.9333333333333333,0.9295774647887324,29.0,71.0,-0.003755868544600971
+cross_domain SARD-full,news_to_social_short,fpr_at_val1,0.9,0.9310344827586207,29.0,71.0,0.03103448275862064
+cross_domain SARD-full,news_to_banglish,auroc,0.49310344827586206,0.5929824561403508,30.0,38.0,0.09987900786448878
+cross_domain SARD-full,news_to_banglish,tpr_at_val1,0.9770114942528736,1.0,30.0,38.0,0.02298850574712641
+cross_domain SARD-full,news_to_banglish,fpr_at_val1,0.9666666666666667,0.9666666666666667,30.0,38.0,0.0
+cross_domain SARD-lite,news_to_news,auroc,0.9847953216374269,0.9847953216374269,30.0,114.0,0.0
+cross_domain SARD-lite,news_to_news,tpr_at_val1,0.6140350877192983,0.6140350877192983,30.0,114.0,0.0
+cross_domain SARD-lite,news_to_news,fpr_at_val1,0.0,0.0,30.0,114.0,0.0
+cross_domain SARD-lite,news_to_wiki,auroc,0.890151515151515,0.890151515151515,30.0,88.0,0.0
+cross_domain SARD-lite,news_to_wiki,tpr_at_val1,0.8522727272727273,0.8522727272727273,30.0,88.0,0.0
+cross_domain SARD-lite,news_to_wiki,fpr_at_val1,0.23333333333333334,0.23333333333333334,30.0,88.0,0.0
+cross_domain SARD-lite,news_to_qa_blog,auroc,0.8010101010101011,0.8010101010101011,30.0,66.0,0.0
+cross_domain SARD-lite,news_to_qa_blog,tpr_at_val1,0.3333333333333333,0.3333333333333333,30.0,66.0,0.0
+cross_domain SARD-lite,news_to_qa_blog,fpr_at_val1,0.06666666666666667,0.06666666666666667,30.0,66.0,0.0
+cross_domain SARD-lite,news_to_social_short,auroc,0.4013333333333333,0.3904808159300631,29.0,71.0,-0.010852517403270201
+cross_domain SARD-lite,news_to_social_short,tpr_at_val1,0.05333333333333334,0.04225352112676056,29.0,71.0,-0.011079812206572774
+cross_domain SARD-lite,news_to_social_short,fpr_at_val1,0.13333333333333333,0.13793103448275862,29.0,71.0,0.004597701149425287
+cross_domain SARD-lite,news_to_banglish,auroc,0.5743295019157089,0.5342105263157896,30.0,38.0,-0.04011897559991928
+cross_domain SARD-lite,news_to_banglish,tpr_at_val1,0.13793103448275862,0.13157894736842105,30.0,38.0,-0.0063520871143375734
+cross_domain SARD-lite,news_to_banglish,fpr_at_val1,0.1,0.1,30.0,38.0,0.0

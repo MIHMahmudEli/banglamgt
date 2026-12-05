@@ -1,0 +1,10 @@
+tier,attack,cls,train,val,test,total
+core,backtrans,machine,1610,353,343,2306
+core,clean,human,700,150,150,1000
+core,clean,machine,1987,434,430,2851
+core,codemix,human,122,27,22,171
+core,codemix,machine,1480,320,320,2120
+core,paraphrase,machine,1248,274,272,1794
+core,translit,human,141,28,28,197
+core,translit,machine,1587,349,339,2275
+extra,clean,human,2800,600,600,4000

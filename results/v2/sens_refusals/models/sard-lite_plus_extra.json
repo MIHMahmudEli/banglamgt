@@ -1,0 +1,23 @@
+{
+  "features": [
+    "sty_mean_sent_len",
+    "sty_burstiness",
+    "sty_mean_word_len",
+    "sty_ttr",
+    "sty_distinct2",
+    "sty_distinct3",
+    "sty_yules_k",
+    "sty_punct_density",
+    "sty_digit_density",
+    "sty_hapax_ratio",
+    "scr_bangla_frac",
+    "scr_latin_frac",
+    "scr_switch_rate"
+  ],
+  "threshold_val_1pct_fpr": 0.9612289079668148,
+  "train_tiers": [
+    "core",
+    "extra"
+  ],
+  "seed": 20260707
+}

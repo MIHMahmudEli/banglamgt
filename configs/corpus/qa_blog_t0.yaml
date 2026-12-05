@@ -1,0 +1,8 @@
+# T0 tier: qa_blog from mC4-bn blog-URL subset (ODC-BY).
+source: web_blog
+domain: qa_blog
+track: bn
+target_count: 200
+scan_limit: 8000        # blog-url docs yielded (≈3.7% of stream)
+seed: 20260707
+output: data/human/qa_blog_t0.jsonl

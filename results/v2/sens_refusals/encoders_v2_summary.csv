@@ -1,0 +1,79 @@
+model,protocol,n_runs,auroc,auroc_sd,tpr_at_tau,fpr_at_tau,n_neg,n_pos
+banglabert_aug,clean_native,3,1.0,0.0,0.9874,0.0011,600.0,343.0
+banglabert_aug,paraphrase,3,0.9999,0.0,0.989,0.0011,600.0,272.0
+banglabert_aug,backtrans,3,1.0,0.0,0.9864,0.0011,600.0,343.0
+banglabert_aug,codemix,3,0.9938,0.0037,0.8323,0.0011,600.0,320.0
+banglabert_aug,legacy_native,3,0.9984,0.0012,0.9027,0.0011,600.0,339.0
+banglabert_aug,romanized_rule,3,0.987,0.0025,0.9027,0.0318,628.0,339.0
+banglabert_aug,romanized_org,3,0.9989,0.0008,0.9027,0.0022,150.0,339.0
+banglabert_aug,romanized_all,3,0.9893,0.0021,0.9027,0.0261,778.0,339.0
+banglabert_aug,banglish_native,3,0.9995,0.0006,0.9619,0.0022,150.0,70.0
+banglabert_aug,mixed_pool,3,0.9963,0.0009,0.9468,0.0152,1378.0,752.0
+banglabert_aug,human FPR [native],3,,,,0.0011,600.0,0.0
+banglabert_aug,human FPR [romanized_rule],3,,,,0.0318,628.0,0.0
+banglabert_aug,human FPR [organic_banglish],3,,,,0.0022,150.0,0.0
+banglabert_augind,clean_native,3,0.9999,0.0001,0.9815,0.0022,600.0,343.0
+banglabert_augind,paraphrase,3,0.9999,0.0,0.9902,0.0022,600.0,272.0
+banglabert_augind,backtrans,3,1.0,0.0,0.9893,0.0022,600.0,343.0
+banglabert_augind,codemix,3,0.9917,0.005,0.7896,0.0022,600.0,320.0
+banglabert_augind,legacy_native,3,0.9976,0.0011,0.8466,0.0022,600.0,339.0
+banglabert_augind,romanized_rule,3,0.9789,0.0025,0.8466,0.0281,628.0,339.0
+banglabert_augind,romanized_org,3,0.9989,0.0005,0.8466,0.0,150.0,339.0
+banglabert_augind,romanized_all,3,0.9827,0.0021,0.8466,0.0227,778.0,339.0
+banglabert_augind,banglish_native,3,0.9999,0.0001,0.9619,0.0,150.0,70.0
+banglabert_augind,mixed_pool,3,0.9945,0.0006,0.9189,0.0138,1378.0,752.0
+banglabert_augind,human FPR [native],3,,,,0.0022,600.0,0.0
+banglabert_augind,human FPR [romanized_rule],3,,,,0.0281,628.0,0.0
+banglabert_augind,human FPR [organic_banglish],3,,,,0.0,150.0,0.0
+banglabert,clean_native,3,0.9997,0.0003,0.9883,0.005,600.0,343.0
+banglabert,paraphrase,3,0.9998,0.0001,0.9939,0.005,600.0,272.0
+banglabert,backtrans,3,0.9994,0.0006,0.9757,0.005,600.0,343.0
+banglabert,codemix,3,0.9785,0.0117,0.7354,0.005,600.0,320.0
+banglabert,legacy_native,3,0.7794,0.0868,0.0442,0.005,600.0,339.0
+banglabert,romanized_rule,3,0.6791,0.0891,0.0442,0.0,628.0,339.0
+banglabert,romanized_org,3,0.6859,0.1987,0.0442,0.0022,150.0,339.0
+banglabert,romanized_all,3,0.6804,0.0728,0.0442,0.0004,778.0,339.0
+banglabert,banglish_native,3,0.9998,0.0003,0.9905,0.0022,150.0,70.0
+banglabert,mixed_pool,3,0.8753,0.029,0.5629,0.0024,1378.0,752.0
+banglabert,human FPR [native],3,,,,0.005,600.0,0.0
+banglabert,human FPR [romanized_rule],3,,,,0.0,628.0,0.0
+banglabert,human FPR [organic_banglish],3,,,,0.0022,150.0,0.0
+xlmr_aug,clean_native,3,0.9993,0.0003,0.9874,0.0133,600.0,343.0
+xlmr_aug,paraphrase,3,0.9997,0.0001,0.9939,0.0133,600.0,272.0
+xlmr_aug,backtrans,3,0.9986,0.0007,0.9747,0.0133,600.0,343.0
+xlmr_aug,codemix,3,0.9983,0.0006,0.9708,0.0133,600.0,320.0
+xlmr_aug,legacy_native,3,0.9978,0.0005,0.9656,0.0133,600.0,339.0
+xlmr_aug,romanized_rule,3,0.9952,0.0009,0.9656,0.0218,628.0,339.0
+xlmr_aug,romanized_org,3,0.9921,0.0053,0.9656,0.0267,150.0,339.0
+xlmr_aug,romanized_all,3,0.9946,0.0003,0.9656,0.0227,778.0,339.0
+xlmr_aug,banglish_native,3,0.9982,0.0014,1.0,0.0267,150.0,70.0
+xlmr_aug,mixed_pool,3,0.9974,0.0003,0.9787,0.0186,1378.0,752.0
+xlmr_aug,human FPR [native],3,,,,0.0133,600.0,0.0
+xlmr_aug,human FPR [romanized_rule],3,,,,0.0218,628.0,0.0
+xlmr_aug,human FPR [organic_banglish],3,,,,0.0267,150.0,0.0
+xlmr_augind,clean_native,3,0.9994,0.0002,0.9854,0.0156,600.0,343.0
+xlmr_augind,paraphrase,3,0.9997,0.0001,0.9914,0.0156,600.0,272.0
+xlmr_augind,backtrans,3,0.998,0.0003,0.9466,0.0156,600.0,343.0
+xlmr_augind,codemix,3,0.9957,0.0042,0.9021,0.0156,600.0,320.0
+xlmr_augind,legacy_native,3,0.9912,0.0044,0.8033,0.0156,600.0,339.0
+xlmr_augind,romanized_rule,3,0.9942,0.0021,0.8033,0.0085,628.0,339.0
+xlmr_augind,romanized_org,3,0.9848,0.0043,0.8033,0.0222,150.0,339.0
+xlmr_augind,romanized_all,3,0.9924,0.0025,0.8033,0.0111,778.0,339.0
+xlmr_augind,banglish_native,3,0.9981,0.0018,1.0,0.0222,150.0,70.0
+xlmr_augind,mixed_pool,3,0.9959,0.0013,0.9047,0.0131,1378.0,752.0
+xlmr_augind,human FPR [native],3,,,,0.0156,600.0,0.0
+xlmr_augind,human FPR [romanized_rule],3,,,,0.0085,628.0,0.0
+xlmr_augind,human FPR [organic_banglish],3,,,,0.0222,150.0,0.0
+xlmr,clean_native,3,0.9992,0.0005,0.9864,0.015,600.0,343.0
+xlmr,paraphrase,3,0.9997,0.0002,0.9951,0.015,600.0,272.0
+xlmr,backtrans,3,0.9985,0.0001,0.9631,0.015,600.0,343.0
+xlmr,codemix,3,0.9966,0.0024,0.9219,0.015,600.0,320.0
+xlmr,legacy_native,3,0.4257,0.0991,0.0138,0.015,600.0,339.0
+xlmr,romanized_rule,3,0.8806,0.0231,0.0138,0.0,628.0,339.0
+xlmr,romanized_org,3,0.4988,0.1145,0.0138,0.0133,150.0,339.0
+xlmr,romanized_all,3,0.807,0.0375,0.0138,0.0026,778.0,339.0
+xlmr,banglish_native,3,0.9971,0.0033,0.9952,0.0133,150.0,70.0
+xlmr,mixed_pool,3,0.8378,0.029,0.5488,0.008,1378.0,752.0
+xlmr,human FPR [native],3,,,,0.015,600.0,0.0
+xlmr,human FPR [romanized_rule],3,,,,0.0,628.0,0.0
+xlmr,human FPR [organic_banglish],3,,,,0.0133,150.0,0.0

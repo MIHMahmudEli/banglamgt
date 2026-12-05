@@ -1,0 +1,40 @@
+{
+  "features": [
+    "logppl_qwen7b",
+    "logrank_qwen7b",
+    "fastdetectgpt_qwen7b",
+    "logppl_bloom7b",
+    "logrank_bloom7b",
+    "fastdetectgpt_bloom7b",
+    "logppl_gpt2large",
+    "logrank_gpt2large",
+    "fastdetectgpt_gpt2large",
+    "xdelta_logppl_qb",
+    "xdelta_logppl_qg",
+    "xdelta_logrank_qb",
+    "xdelta_logrank_qg",
+    "xdelta_fastdetectgpt_qb",
+    "xdelta_fastdetectgpt_qg",
+    "tokens_per_word_qwen7b",
+    "tokens_per_word_bloom7b",
+    "tokens_per_word_gpt2large",
+    "sty_mean_sent_len",
+    "sty_burstiness",
+    "sty_mean_word_len",
+    "sty_ttr",
+    "sty_distinct2",
+    "sty_distinct3",
+    "sty_yules_k",
+    "sty_punct_density",
+    "sty_digit_density",
+    "sty_hapax_ratio",
+    "scr_bangla_frac",
+    "scr_latin_frac",
+    "scr_switch_rate"
+  ],
+  "threshold_val_1pct_fpr": 0.9941361152573732,
+  "train_tiers": [
+    "core"
+  ],
+  "seed": 20260707
+}

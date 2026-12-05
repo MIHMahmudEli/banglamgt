@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "banglamgt"
+version = "0.1.0"
+description = "BanglaMGT-Bench: machine-generated text detection in native, romanized and code-mixed Bangla"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "pyarrow>=14",
+    "pyyaml>=6",
+    "python-dotenv>=1.0",
+]
+
+[project.urls]
+Repository = "https://github.com/MIHMahmudEli/banglamgt"
+Dataset = "https://huggingface.co/datasets/MohsinElis/banglamgt-data"
+
+[project.optional-dependencies]
+# heavy deps installed only where needed (Kaggle notebooks pin exact versions)
+# the benchmark was built without indic-nlp-library; installing it changes normalisation
+corpus = ["datasets>=2.19"]
+gen = ["openai>=1.30", "google-genai", "groq", "huggingface_hub>=0.23"]
+gpu = ["torch>=2.2", "transformers>=4.40", "accelerate", "bitsandbytes", "sentence-transformers"]
+attacks = ["aksharamukha", "sacrebleu", "indic_transliteration", "avro.py"]
+eval = ["scikit-learn>=1.4", "lightgbm>=4.3", "matplotlib>=3.8", "scipy>=1.11"]
+dev = ["pytest>=8", "ruff>=0.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,139 @@
+{
+ "method": "exact Jaccard of character 5-gram shingle sets, threshold 0.8",
+ "human_core": {
+  "n_docs": 1000,
+  "n_pairs": 499500,
+  "pairs_ge_0.8": 4,
+  "pairs_ge_0.5": 4,
+  "max_jaccard": 1.0,
+  "top_pairs": [
+   [
+    "social_short-human-000006",
+    "social_short-human-000050",
+    1.0
+   ],
+   [
+    "social_short-human-000007",
+    "social_short-human-000162",
+    1.0
+   ],
+   [
+    "social_short-human-000021",
+    "social_short-human-000161",
+    1.0
+   ],
+   [
+    "social_short-human-000126",
+    "social_short-human-000193",
+    1.0
+   ],
+   [
+    "qa_blog-human-000018",
+    "qa_blog-human-000019",
+    0.1586
+   ]
+  ]
+ },
+ "machine_clean": {
+  "n_docs": 2851,
+  "n_pairs": 4062675,
+  "pairs_ge_0.8": 1006,
+  "pairs_ge_0.5": 1606,
+  "max_jaccard": 1.0,
+  "top_pairs": [
+   [
+    "banglish-claude-000001",
+    "banglish-claude-000002",
+    1.0
+   ],
+   [
+    "banglish-claude-000001",
+    "banglish-claude-000043",
+    1.0
+   ],
+   [
+    "banglish-claude-000001",
+    "banglish-claude-000046",
+    1.0
+   ],
+   [
+    "banglish-claude-000001",
+    "banglish-claude-000050",
+    1.0
+   ],
+   [
+    "banglish-claude-000001",
+    "banglish-claude-000068",
+    1.0
+   ]
+  ]
+ },
+ "human_extra": {
+  "n_docs": 4000,
+  "n_pairs": 7998000,
+  "pairs_ge_0.8": 111,
+  "pairs_ge_0.5": 114,
+  "max_jaccard": 1.0,
+  "top_pairs": [
+   [
+    "banglish-human-000283",
+    "banglish-human-000320",
+    1.0
+   ],
+   [
+    "banglish-human-000283",
+    "banglish-human-000400",
+    1.0
+   ],
+   [
+    "banglish-human-000283",
+    "banglish-human-000512",
+    1.0
+   ],
+   [
+    "banglish-human-000283",
+    "banglish-human-000602",
+    1.0
+   ],
+   [
+    "banglish-human-000283",
+    "banglish-human-000731",
+    1.0
+   ]
+  ]
+ },
+ "human_core_plus_extra": {
+  "n_docs": 5000,
+  "n_pairs": 12497500,
+  "pairs_ge_0.8": 172,
+  "pairs_ge_0.5": 175,
+  "max_jaccard": 1.0,
+  "top_pairs": [
+   [
+    "banglish-human-000013",
+    "banglish-human-000283",
+    1.0
+   ],
+   [
+    "banglish-human-000013",
+    "banglish-human-000320",
+    1.0
+   ],
+   [
+    "banglish-human-000013",
+    "banglish-human-000400",
+    1.0
+   ],
+   [
+    "banglish-human-000013",
+    "banglish-human-000512",
+    1.0
+   ],
+   [
+    "banglish-human-000013",
+    "banglish-human-000602",
+    1.0
+   ]
+  ]
+ }
+}

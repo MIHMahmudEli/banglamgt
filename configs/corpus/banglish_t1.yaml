@@ -1,0 +1,11 @@
+# T1 tier: banglish/code-mixed track from BanglishRev Review Content.
+source: banglishrev
+domain: banglish
+track: mixed
+target_count: 1000
+scan_limit: 60000       # reviews scanned (nested), ~6% pass the 30w floor
+min_words: 30
+max_words: 200
+min_sentences: 1
+seed: 20260707
+output: data/human/banglish_t1.jsonl

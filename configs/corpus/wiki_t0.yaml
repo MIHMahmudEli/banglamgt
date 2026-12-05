@@ -1,0 +1,8 @@
+# Wikipedia corpus (T0 tier, 200 documents).
+source: wikipedia
+domain: wiki
+track: bn
+target_count: 200
+scan_limit: 5000        # safety cap on streamed articles
+seed: 20260707
+output: data/human/wiki_t0.jsonl

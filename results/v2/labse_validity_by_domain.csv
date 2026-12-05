@@ -1,0 +1,17 @@
+attack,domain,sim_doc,sim_sent,valid_doc,valid_sent
+backtrans,news,0.9552,0.9847,0.9973,0.9864
+backtrans,qa_blog,0.9525,0.9803,0.9935,0.9804
+backtrans,social_short,0.9015,0.9253,0.9357,0.963
+backtrans,wiki,0.9648,0.9902,0.9983,0.9983
+codemix,news,0.9726,0.9926,0.9985,1.0
+codemix,qa_blog,0.9719,0.991,0.9932,1.0
+codemix,social_short,0.9739,0.9807,0.9977,0.9977
+codemix,wiki,0.9694,0.991,1.0,1.0
+paraphrase,news,0.9354,0.9819,0.9891,1.0
+paraphrase,qa_blog,0.9637,0.9896,1.0,1.0
+paraphrase,social_short,0.8924,0.9001,0.9256,0.8906
+paraphrase,wiki,0.9567,0.9836,1.0,1.0
+translit,news,0.3832,0.2005,0.0,0.0
+translit,qa_blog,0.3661,0.1852,0.0,0.0
+translit,social_short,0.3064,0.3118,0.0,0.0019
+translit,wiki,0.423,0.2409,0.0,0.0

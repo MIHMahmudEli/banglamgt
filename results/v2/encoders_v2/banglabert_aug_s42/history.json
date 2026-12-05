@@ -1,0 +1,94 @@
+{
+ "run": "banglabert_aug_s42",
+ "base_model": "csebuetnlp/banglabert",
+ "seed": 42,
+ "config": {
+  "epochs": 3,
+  "batch_size": 16,
+  "max_length": 512,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "max_grad_norm": 1.0,
+  "eval_every": 150
+ },
+ "augment": true,
+ "aug_fraction": 0.5,
+ "n_train": 7692,
+ "n_val": 2137,
+ "best_val_auroc": 0.9971735140477199,
+ "history": [
+  {
+   "step": 150,
+   "tag": "step150",
+   "val_auroc": 0.9493905595557438,
+   "minutes": 1.7
+  },
+  {
+   "step": 300,
+   "tag": "step300",
+   "val_auroc": 0.9864746576309473,
+   "minutes": 3.4
+  },
+  {
+   "step": 450,
+   "tag": "step450",
+   "val_auroc": 0.9939159489858346,
+   "minutes": 5.1
+  },
+  {
+   "step": 481,
+   "tag": "epoch1",
+   "val_auroc": 0.9930547319873877,
+   "minutes": 6.0
+  },
+  {
+   "step": 600,
+   "tag": "step600",
+   "val_auroc": 0.9926438891241941,
+   "minutes": 7.5
+  },
+  {
+   "step": 750,
+   "tag": "step750",
+   "val_auroc": 0.9954322556355594,
+   "minutes": 9.2
+  },
+  {
+   "step": 900,
+   "tag": "step900",
+   "val_auroc": 0.995559320438609,
+   "minutes": 10.9
+  },
+  {
+   "step": 962,
+   "tag": "epoch2",
+   "val_auroc": 0.9971735140477199,
+   "minutes": 12.0
+  },
+  {
+   "step": 1050,
+   "tag": "step1050",
+   "val_auroc": 0.9963988893594993,
+   "minutes": 13.3
+  },
+  {
+   "step": 1200,
+   "tag": "step1200",
+   "val_auroc": 0.9968134971057461,
+   "minutes": 14.9
+  },
+  {
+   "step": 1350,
+   "tag": "step1350",
+   "val_auroc": 0.9963287684126312,
+   "minutes": 16.6
+  },
+  {
+   "step": 1443,
+   "tag": "epoch3",
+   "val_auroc": 0.996843145559791,
+   "minutes": 17.9
+  }
+ ]
+}
